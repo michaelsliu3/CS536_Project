@@ -141,8 +141,9 @@ class LlmOptionTests(unittest.TestCase):
         parser = argparse.ArgumentParser()
         for flag in ("--skip-zero-shot", "--skip-embeddings", "--skip-lora"):
             parser.add_argument(flag, action="store_true")
-        for flag in ("--zero-shot-sizes", "--embedding-sizes"):
+        for flag in ("--zero-shot-sizes", "--embedding-sizes", "--yesno-lora-sizes"):
             parser.add_argument(flag, nargs="+")
+        parser.add_argument("--lora-seeds", nargs="+", type=int)
         for flag in ("--zero-shot-batch", "--embedding-batch"):
             parser.add_argument(flag, type=int)
         return parser.parse_args(list(argv))
@@ -168,6 +169,24 @@ class LlmOptionTests(unittest.TestCase):
         self.assertEqual(settings, {"RUN_EMBED": False, "RUN_FINETUNE": False,
                                     "ZS_MODELS": ["Qwen/Qwen2.5-Coder-1.5B-Instruct", "Qwen/Qwen2.5-Coder-7B-Instruct"],
                                     "PLOT_METHODS": ["tabular, logistic", "zero-shot 1.5B", "zero-shot 7B"], "ZS_BATCH": 2})
+
+    def test_the_yes_no_lora_sets_its_models_seeds_and_figure(self):
+        settings = runner.llm_settings(self.options("--zero-shot-sizes", "7", "--skip-embeddings", "--skip-lora",
+                                                    "--yesno-lora-sizes", "7", "--lora-seeds", "0"))
+        self.assertEqual(settings, {"RUN_EMBED": False, "RUN_FINETUNE": False,
+                                    "ZS_MODELS": ["Qwen/Qwen2.5-Coder-7B-Instruct"],
+                                    "FT_YESNO_MODELS": ["Qwen/Qwen2.5-Coder-7B-Instruct"], "FT_SEEDS": [0],
+                                    "PLOT_METHODS": ["tabular, logistic", "zero-shot 7B", "LoRA yes/no 7B"]})
+
+    def test_the_notebook_has_the_yes_no_section_and_its_settings(self):
+        notebook = json.loads((PROJECT_ROOT / "notebooks" / runner.NOTEBOOKS["llm"]).read_text(encoding="utf-8"))
+        source = "".join("".join(cell["source"]) for cell in notebook["cells"] if cell["cell_type"] == "code")
+        for name in ("FT_YESNO_MODELS = []", "FT_SEEDS", "def zs_prompts(", "def yes_no_ids(", "def finetune_yesno_fold(",
+                     '"LoRA yes/no": 6'):
+            self.assertIn(name, source)
+        # The runner's settings are applied after the cell that sets TARGET_SPEND, so the default must be in it.
+        config = next("".join(cell["source"]) for cell in notebook["cells"] if "TARGET_SPEND = " in "".join(cell["source"]))
+        self.assertIn("FT_YESNO_MODELS = []", config)
 
 
 if __name__ == "__main__":

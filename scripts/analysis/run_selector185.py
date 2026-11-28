@@ -25,7 +25,12 @@ levels, which the 50% run's tabular facts included, do not exist for them.
 the non-LLM models too. Every model output is cached per model, seed and fold under the results
 folder, so a stopped run continues where it stopped. `--skip-lora` leaves out the fine-tuning,
 which is most of the GPU time. `--zero-shot-sizes` and `--embedding-sizes` name the Qwen2.5-Coder
-sizes to use in place of the notebook's lists (which go up to 14B).
+sizes to use in place of the notebook's lists (which go up to 14B). `--yesno-lora-sizes` trains
+those sizes with LoRA on the zero-shot question's own Yes/No answer (the notebook's section 11b),
+for example on one GPU:
+
+    python scripts/analysis/run_selector185.py llm --out results/selector185_llm_yesno \\
+        --zero-shot-sizes 7 --skip-embeddings --skip-lora --yesno-lora-sizes 7
 """
 from __future__ import annotations
 
@@ -72,15 +77,22 @@ def llm_settings(args) -> dict:
     """What the `llm` options set after the notebook's configuration cell."""
     settings = {name: False for name, skip in (("RUN_ZERO_SHOT", args.skip_zero_shot), ("RUN_EMBED", args.skip_embeddings),
                                                ("RUN_FINETUNE", args.skip_lora)) if skip}
-    for name, sizes in (("ZS_MODELS", args.zero_shot_sizes), ("EMB_MODELS", args.embedding_sizes)):
+    yesno_sizes = getattr(args, "yesno_lora_sizes", None)
+    for name, sizes in (("ZS_MODELS", args.zero_shot_sizes), ("EMB_MODELS", args.embedding_sizes),
+                        ("FT_YESNO_MODELS", yesno_sizes)):
         if sizes:
             settings[name] = model_names(sizes)
-    if args.zero_shot_sizes or args.embedding_sizes:              # draw the models of this run in the figure
+    if getattr(args, "lora_seeds", None):
+        settings["FT_SEEDS"] = list(args.lora_seeds)
+    if args.zero_shot_sizes or args.embedding_sizes or yesno_sizes:   # draw the models of this run in the figure
+        size = lambda name: name.split("-Coder-")[1].split("-")[0]
         shown = ["tabular, logistic"]
         if args.zero_shot_sizes and not args.skip_zero_shot:
-            shown += [f"zero-shot {name.split('-Coder-')[1].split('-')[0]}" for name in model_names(args.zero_shot_sizes)]
+            shown += [f"zero-shot {size(name)}" for name in model_names(args.zero_shot_sizes)]
         if args.embedding_sizes and not args.skip_embeddings:
-            shown += [f"embedding {name.split('-Coder-')[1].split('-')[0]}" for name in model_names(args.embedding_sizes)]
+            shown += [f"embedding {size(name)}" for name in model_names(args.embedding_sizes)]
+        if yesno_sizes:
+            shown += [f"LoRA yes/no {size(name)}" for name in model_names(yesno_sizes)]
         settings["PLOT_METHODS"] = shown
     for name, value in (("ZS_BATCH", args.zero_shot_batch), ("EMB_BATCH", args.embedding_batch)):
         if value:
@@ -231,6 +243,10 @@ def main(argv=None) -> int:
             p.add_argument("--skip-lora", action="store_true")
             p.add_argument("--zero-shot-sizes", nargs="+", metavar="SIZE", help="model sizes for the zero-shot question, e.g. 1.5 3 7")
             p.add_argument("--embedding-sizes", nargs="+", metavar="SIZE", help="model sizes for the embeddings, e.g. 1.5 3 7")
+            p.add_argument("--yesno-lora-sizes", nargs="+", metavar="SIZE",
+                           help="model sizes to train with LoRA on the zero-shot question's Yes/No answer (section 11b), e.g. 7")
+            p.add_argument("--lora-seeds", nargs="+", type=int, metavar="SEED",
+                           help="seeds for both LoRA sections in place of the notebook's 0 1 2; cached seeds are reused")
             p.add_argument("--zero-shot-batch", type=int, help="hunks per batch for the zero-shot question (the notebook's is 4)")
             p.add_argument("--embedding-batch", type=int, help="hunks per batch for the embeddings (the notebook's is 8)")
     args = parser.parse_args(argv)
