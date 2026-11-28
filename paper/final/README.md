@@ -49,7 +49,8 @@ abstract pages for 2601.19494, 2511.07017, 2310.04408, 2203.09095, 2603.27277, 2
 `Qwen/Qwen3.8-27B`; and the `openai/codex` repository. Papers are cited by what those pages show. A venue
 is given only where the page names one.
 
-The acknowledgments and the team-contribution lines were confirmed by Michael on November 28, 2026.
+The report has no thank-you line, as in the midpoint report. The statement on the use of tools and the
+team-contribution lines were confirmed by Michael on November 28, 2026.
 
 ## Not claimed
 
