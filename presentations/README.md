@@ -1,0 +1,14 @@
+# Presentations
+
+| File | What it is |
+|---|---|
+| `Roadmap update since the midpoint.pptx` | The roadmap update of November 10, 2026 (12 slides): the plan after the midpoint check-in |
+| `Results since the roadmap update.pptx` | What was measured between November 10 and November 28, 2026 (13 slides) |
+| `Final presentation - Learning to select context for code review.pptx` | The final talk (11 slides, built for 10 minutes), written for people who have not seen the earlier decks |
+
+The last two were made on claude.ai and converted on November 28, 2026. In these files each slide is one
+full-slide picture, so they present as designed but their text cannot be edited in PowerPoint. The editable
+originals are the two decks on claude.ai; a deck's own Share menu exports an editable PowerPoint or PDF.
+
+The numbers on the slides come from the documents under `docs/` (`aacr_confirmation_run.md`,
+`selector50_run.md`, `selector185_must_fix.md`, `selector_loop_185.md`, `codex_blocks_run.md`).
