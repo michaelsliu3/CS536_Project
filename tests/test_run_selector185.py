@@ -184,6 +184,11 @@ class LlmOptionTests(unittest.TestCase):
         for name in ("FT_YESNO_MODELS = []", "FT_SEEDS", "def zs_prompts(", "def yes_no_ids(", "def finetune_yesno_fold(",
                      '"LoRA yes/no": 6'):
             self.assertIn(name, source)
+        # The label is read from the environment in the configuration cell, before FT_TAG is made from it.
+        self.assertIn('LABEL = os.environ.get("SELECTOR_LABEL", "wider")', source)
+        self.assertLess(source.index('LABEL = os.environ.get("SELECTOR_LABEL", "wider")'), source.index("FT_TAG = "))
+        for label in runner.LABELS_LLM:
+            self.assertIn(f'"{label}": Y_', source)
         # The runner's settings are applied after the cell that sets TARGET_SPEND, so the default must be in it.
         config = next("".join(cell["source"]) for cell in notebook["cells"] if "TARGET_SPEND = " in "".join(cell["source"]))
         self.assertIn("FT_YESNO_MODELS = []", config)

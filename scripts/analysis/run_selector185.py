@@ -31,6 +31,11 @@ for example on one GPU:
 
     python scripts/analysis/run_selector185.py llm --out results/selector185_llm_yesno \\
         --zero-shot-sizes 7 --skip-embeddings --skip-lora --yesno-lora-sizes 7
+
+`--label function` trains the selectors on "the function level alone covers more references than
+no context" in place of "some wider level does". The main comparison upgrades hunks to the function
+level, so this label matches what the selector's answer is used for. The non-LLM run's scores were
+trained on the other label and are then left out. Give such a run its own --out folder.
 """
 from __future__ import annotations
 
@@ -54,6 +59,7 @@ CONTEXTS = PROJECT_ROOT / "data/aacr_hunk/context_levels.jsonl"
 LABELS = PROJECT_ROOT / "data/aacr_hunk/labels/severity_qwen3.8-27b_think.jsonl"
 DATA = PROJECT_ROOT / "data/aacr_hunk_selector_files"
 NOTEBOOKS = {"nonllm": "selector50_nonllm.ipynb", "llm": "selector50_llm_a100.ipynb"}
+LABELS_LLM = ("wider", "wider_weighted", "function")       # the LLM notebook's LABEL, read from SELECTOR_LABEL
 OUT = {"nonllm": PROJECT_ROOT / "results/selector185_nonllm", "llm": PROJECT_ROOT / "results/selector185_llm"}
 # Parts of a PR's or a level's record that no notebook reads; left out of the slim contexts.
 PR_DROP = ("audit", "build", "fetch_log", "hunk_checks", "known_paths")
@@ -243,6 +249,10 @@ def main(argv=None) -> int:
             p.add_argument("--skip-lora", action="store_true")
             p.add_argument("--zero-shot-sizes", nargs="+", metavar="SIZE", help="model sizes for the zero-shot question, e.g. 1.5 3 7")
             p.add_argument("--embedding-sizes", nargs="+", metavar="SIZE", help="model sizes for the embeddings, e.g. 1.5 3 7")
+            p.add_argument("--label", choices=LABELS_LLM, default="wider",
+                           help="what the selectors are trained to predict: some wider level covers more references than "
+                                "no context (wider, the default), the same with severity weights, or the function level "
+                                "alone covers more (function), which is what the main comparison's upgrade acts on")
             p.add_argument("--yesno-lora-sizes", nargs="+", metavar="SIZE",
                            help="model sizes to train with LoRA on the zero-shot question's Yes/No answer (section 11b), e.g. 7")
             p.add_argument("--lora-seeds", nargs="+", type=int, metavar="SEED",
@@ -267,6 +277,7 @@ def main(argv=None) -> int:
         if args.nonllm.is_file():
             shutil.copyfile(args.nonllm, args.out / "nonllm_oof_scores.csv")
         settings = llm_settings(args)
+        os.environ["SELECTOR_LABEL"] = args.label      # read by the notebook's configuration cell
     run_notebook(args.command, args.data.resolve(), args.out.resolve(), settings)
     return 0
 
