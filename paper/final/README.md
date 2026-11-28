@@ -5,7 +5,9 @@ final report (kickoff: 5 to 8 pages in the NeurIPS-style template, unlimited app
 repository; content: motivation, methods, main results, experiments, observations, lessons learned).
 First draft written on November 28, 2026.
 
-The main text is 7 pages; references and three appendices follow (11 pages in all).
+The main text ends near the top of page 8; references and three appendices follow (12 pages in all).
+On November 28 the whole text was reworded in plainer language at Michael's request; no number,
+citation or table changed.
 
 ## Build
 
