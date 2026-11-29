@@ -188,7 +188,10 @@ Ours, callees & 1 & 3,601 & 12.47 & 569 & 276 & $-154$ \ci{-219}{-93}\\
 
 Table~\ref{tab:codex} measures the alternative to choosing context in advance. On 1,000 hunks, Codex makes 16.3 requests per hunk and reads 348,720 input tokens, because every request sends its instructions and the whole conversation again. We price cached input at a twentieth of new input. Even so, Codex costs 19.4 times our no-context review and 9.2 times our widest level. It also finds fewer of the reference comments: 415 against 568 to 578. That is 27 to 28\% fewer, and the interval excludes zero for every level. Codex writes 2,197 findings about code outside the hunk it was asked to review. Our scoring does not count those. Its exploring pulls it away from the change. The gap is not the same everywhere. After seeing the totals, we split the comments by what they need. Codex is behind on comments that can be answered from the diff or the file (182 against 242, and 109 against 152, for no context). On comments that need the repository it is level with our reviews (64 against 63 to 74). So exploring catches up where the repository is needed and loses elsewhere. For this reviewer and this benchmark, one request with context chosen in advance is both better and far cheaper. That is the idea a selector builds on.
 
-\section{Observations: when context helps, and why the selectors fail}
+\subsection{RQ3: when context helps, and why the selectors fail}
+\label{sec:rq3}
+Four observations from the saved table explain the results above.
+
 \paragraph{Context changes which comments are found, not how many.} The reviewer writes about 1.5 findings per hunk at every level (2,708 to 2,772 findings on 1,811 hunks). Of the 1,419 reference comments, 505 are covered at all four levels and 424 at none. The other 490 (34.5\%) are covered at some levels and not at others. Going from no context to the function level, 179 hunks cover more comments and 181 cover fewer. The levels average out the same because each wider level loses about as many comments as it gains.
 
 \paragraph{More context pulls attention away from the change.} Findings that quote code outside the reviewed hunk rise from 25 with no context to 276 with callees, on the 1,000-hunk sample of Table~\ref{tab:codex}. For comments that the benchmark marks as answerable from the diff, the file level covers 4.6 points fewer than the function level \ci{-7.7}{-1.0}. We saw this on the first half and again on the second. In the ten-level pilot, the widest levels fell below no context. Others have reported the same effect of irrelevant context on other tasks \citep{shi2023distracted}. It means context that is not needed costs more than tokens.
@@ -197,13 +200,6 @@ Table~\ref{tab:codex} measures the alternative to choosing context in advance. O
 
 \paragraph{Why prediction is hard.} Two measurements limit what any selector can do here. First, the label is noisy. On five pull requests that we reviewed three times, the same level run twice disagrees on 6.1\% of comments. Two different levels on the same pull requests disagree on 15.2\%. So a good part of ``this hunk needs context'' is just variation between runs. Second, the signal we can use is mostly size. The 7B model says yes for 86\% of hunks that carry a blocking comment and for 72\% of the others, a difference of 14.1 points \ci{+7.0}{+20.4}. But the number of changed lines alone ranks those hunks better (AUC 0.688 against 0.625), and a largest-first rule matches the loop's gate.
 
-\section{Lessons learned}
-\textbf{Run the whole pipeline first.} The largest effect in the project had nothing to do with context. It came from the unit of review and the reviewer's prompt, and we only found it once every stage ran end to end. Moving from one request per pull request to one per hunk raised recall from about 6\% to about 52\%.
-\textbf{Confirm on new data.} The gain on blocking comments was the largest of 18 groups we had looked at, and it disappeared on the second half. Because we had written the comparison down before the second run, we could call it chance.
-\textbf{Do not trust a proxy or a single number.} In the pilot, merge status and accuracy on an unbalanced label both looked fine while the model had learned nothing. We now report ranking metrics with intervals over repositories.
-\textbf{Always compare with the simple baselines.} Random choice with the same budget and a size rule were the comparisons that settled every claim about the selectors and the gate.
-\textbf{Simulate before paying.} The saved table let us test 21 selectors, a loop and its gates without running a single new review.
-
 \section{Limitations and future work}
 This is early evidence from one benchmark, one reviewer model and one judge. The judge is the same model as the reviewer, and no person has checked its matches or the severity labels. The first things to add are a judge from another model family and a sample checked by people. We reviewed each hunk at each level only once. We do not score findings that match no reference comment. And we simulated the loop from reviews that never saw each other. With 185 pull requests, the later steps of the loop have only 145 and 68 positive hunks to learn from.
 
@@ -211,6 +207,13 @@ The results point to concrete next steps. The selector needs inputs about what a
 
 \section{Conclusion}
 We wanted to learn which context each code change needs. On a full benchmark with a frozen reviewer, no fixed context level and no learned selector did better than reviewing the diff alone. What a selector can see before a review comes down mostly to the size of the change. The same data shows the goal is real. The choice of context decides a third of the comments. A perfect choice per hunk would add 17\% more comments for 8\% more cost. And one well-formed request per hunk already beats a coding agent at a twentieth of its cost. The open problem is the predictor. The saved table, the loop and the baselines we built here are the tools for working on it.
+
+\paragraph{Lessons learned.} We take five lessons from the project.
+\textbf{Run the whole pipeline first.} The largest effect in the project had nothing to do with context. It came from the unit of review and the reviewer's prompt, and we only found it once every stage ran end to end. Moving from one request per pull request to one per hunk raised recall from about 6\% to about 52\%.
+\textbf{Confirm on new data.} The gain on blocking comments was the largest of 18 groups we had looked at, and it disappeared on the second half. Because we had written the comparison down before the second run, we could call it chance.
+\textbf{Do not trust a proxy or a single number.} In the pilot, merge status and accuracy on an unbalanced label both looked fine while the model had learned nothing. We now report ranking metrics with intervals over repositories.
+\textbf{Always compare with the simple baselines.} Random choice with the same budget and a size rule were the comparisons that settled every claim about the selectors and the gate.
+\textbf{Simulate before paying.} The saved table let us test 21 selectors, a loop and its gates without running a single new review.
 
 \paragraph{Use of tools.} We used LLM coding assistants (OpenAI Codex, Cursor and Anthropic's Claude Code) to write and debug code, to run analyses and to edit text. Scripts in the repository produce every number in this report from saved model outputs. The team checked the implementation and is responsible for the results. The benchmark, models and tools we build on are cited above.
 
@@ -222,7 +225,7 @@ We wanted to learn which context each code change needs. On a full benchmark wit
 \appendix
 \section{From the proposal to the final report}
 \label{app:plan}
-Table~\ref{tab:plan} puts the proposal's plan next to what we did. The research question, the frozen reviewer, the small selector, the baselines and the evaluation of quality against cost are as proposed. The benchmark, the form of context and the quality measure changed after the midpoint, for the reasons given in the introduction. The proposal named two risks, and both came true: a fixed choice turned out to be close to the best, and a selector learned what is mostly a size rule. For both, the proposal's fallback was to analyze where context helps and why learning fails. Sections 4 and 5 do that.
+Table~\ref{tab:plan} puts the proposal's plan next to what we did. The research question, the frozen reviewer, the small selector, the baselines and the evaluation of quality against cost are as proposed. The benchmark, the form of context and the quality measure changed after the midpoint, for the reasons given in the introduction. The proposal named two risks, and both came true: a fixed choice turned out to be close to the best, and a selector learned what is mostly a size rule. For both, the proposal's fallback was to analyze where context helps and why learning fails. Section~\ref{sec:rq3} does that.
 
 \begin{table}[h]
 \caption{The proposal's plan next to what we did.}

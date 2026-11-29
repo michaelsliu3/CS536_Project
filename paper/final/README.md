@@ -6,6 +6,8 @@ repository; content: motivation, methods, main results, experiments, observation
 First draft written on November 28, 2026.
 
 The main text ends near the top of page 8; references and three appendices follow (12 pages in all).
+The kickoff's "observations" are Section 4.5 (RQ3) and its "lessons learned" are a paragraph of the
+conclusion; at Michael's request on November 28 they are no longer sections of their own.
 On November 28 the whole text was reworded in plainer language at Michael's request; no number,
 citation or table changed.
 
