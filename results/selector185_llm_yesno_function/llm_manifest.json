@@ -1,0 +1,86 @@
+{
+ "written_at": "2026-11-29T13:36:14+0800",
+ "inputs": {
+  "outcomes": "/root/CS536_Project/data/aacr_hunk_selector_files/hunk_outcomes.json",
+  "contexts": "/root/CS536_Project/data/aacr_hunk_selector_files/context_levels_slim.jsonl",
+  "coverage": "/root/CS536_Project/data/aacr_hunk_selector_files/coverage.csv"
+ },
+ "sha256": {
+  "outcomes": "ea7e2f3c37fa3064841ac6968882d29e850acb969ae0d59191ecb648acdd9e07",
+  "contexts": "471d2a0cdb8116bc84d6c2c0621741a351c34d8ee0b95d6865a72d754c08d953",
+  "coverage": "ccb9f3d54a9e8fe2b55e70ef7593c044046b3ea174bd500490fbff42ad976127"
+ },
+ "hunks": 1811,
+ "references": 1419,
+ "label": "function",
+ "positives": 179,
+ "cv": "group5",
+ "folds": 5,
+ "fold_hash": "d9125e9ed7",
+ "base_level": "H01_min",
+ "upgrade_levels": [
+  "H02_function",
+  "H03_file",
+  "H04_callees1"
+ ],
+ "main_upgrade": "H02_function",
+ "spend": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.7,
+  1.0
+ ],
+ "target_spend": 0.3,
+ "target_weighting": "agreed",
+ "n_random": 1000,
+ "n_boot": 2000,
+ "zs_models": [
+  "Qwen/Qwen2.5-Coder-7B-Instruct"
+ ],
+ "emb_models": [],
+ "ft_models": [],
+ "ft_yesno_models": [
+  "Qwen/Qwen2.5-Coder-7B-Instruct"
+ ],
+ "max_len": 2048,
+ "diff_share": 0.6,
+ "use_meta": true,
+ "emb_pca": 32,
+ "finetune": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "epochs": 3,
+  "lr": 0.0002,
+  "batch": 4,
+  "grad_acc": 4,
+  "lora": [
+   16,
+   32,
+   0.05
+  ],
+  "tag": "adca2bcf",
+  "grad_ckpt": true
+ },
+ "smoke": false,
+ "seconds": {
+  "zero-shot 7B": 69.0341727733612,
+  "LoRA yes/no 7B": 12616.23410820961
+ },
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "2.3.5",
+  "pandas": "3.1.0",
+  "sklearn": "1.9.1",
+  "torch": "2.14.0+cu130",
+  "transformers": "5.20.2",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "dtype": "torch.bfloat16"
+ },
+ "note": "AACR-Bench, 185 PRs, 1811 hunks, four levels; tabular facts from the four reviewed levels only. One reviewer run. No locked test set."
+}
