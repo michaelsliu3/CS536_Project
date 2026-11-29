@@ -11,6 +11,25 @@ conclusion; at Michael's request on November 28 they are no longer sections of t
 On November 28 the whole text was reworded in plainer language at Michael's request; no number,
 citation or table changed.
 
+## Revised version (`main_v2.tex`)
+
+`main_v2.tex` is a copy of `main.tex` revised by Li-Hua on November 29, 2026; `main.tex` is unchanged.
+No number, table value, citation or figure changed. The revisions:
+
+- A shorter abstract (method, main findings and conclusion), written in the same voice as the body.
+- Sections 1 to 6 and the appendices reworded in a formal academic voice, with consistent terms:
+  "oracle" for the hindsight policies, "hunk features", "random selection", "stored table".
+- References numbered in order of citation, with initials for first names and a `\small` reference
+  list, as in the NeurIPS template's example (`neurips_unsrt.bst`, a copy of natbib's `unsrtnat.bst`
+  with only the name format changed).
+- Section 4.5 is titled "Observations (RQ3): ..." so the kickoff's "observations" are easy to find.
+- Section 3 gives the severity score as a formula; Appendix B lists the four other weightings.
+- Section 4.1 no longer mentions the 28-PR pilot (Section 3 already does).
+
+Build with `latexmk -pdf main_v2.tex` (pdflatex) or `tectonic main_v2.tex`. The main text still ends
+on page 8 (13 pages in all), and the last build had no overfull-box warnings. Figure 3's legend still
+says "hindsight"; its caption reads "hindsight (oracle)".
+
 ## Build
 
 ```bash
