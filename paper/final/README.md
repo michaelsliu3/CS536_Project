@@ -3,9 +3,9 @@
 Main source: `main.tex`, with `references.bib` and the figures under `figures/`. This is the course's
 final report (kickoff: 5 to 8 pages in the NeurIPS-style template, unlimited appendix, link to the
 repository; content: motivation, methods, main results, experiments, observations, lessons learned).
-First draft written on November 28, 2026.
+First draft written on November 28, 2026; the fine-tuned 7B selector was added on November 29.
 
-The main text ends near the top of page 8; references and three appendices follow (12 pages in all).
+The main text ends on page 8; references and three appendices follow (13 pages in all).
 The kickoff's "observations" are Section 4.5 (RQ3) and its "lessons learned" are a paragraph of the
 conclusion; at Michael's request on November 28 they are no longer sections of their own.
 On November 28 the whole text was reworded in plainer language at Michael's request; no number,
@@ -33,8 +33,9 @@ and fonts are untouched. The conference checklist is not included.
 |---|---|
 | Table 1, Figure 2, groups, wording (levels on the first 93, the new 92 and all 185) | `docs/aacr_confirmation_run.md`; `scripts/analysis/confirmation_run_report.py` |
 | Table 2 (selectors on all 185) and the must-fix paragraph | `results/selector185_llm/llm_auc.csv`, `llm_budget_table.csv`; `docs/selector185_must_fix.md` |
+| The fine-tuned 7B selector: the first two rows of Table 2, its paragraph in Section 4.2, Table 8 and the appendix paragraphs | `results/selector185_llm_yesno/` (positive label) and `results/selector185_llm_yesno_function/` (function label): `llm_auc.csv`, `llm_budget_table.csv`, `llm_bootstrap.csv`, the training logs; `docs/selector_yesno_lora_run.md` |
 | The 21 selectors on the first 93 (text and Table 7) | `docs/selector50_run.md` |
-| Figure 3 and the loop, with both gates (text, Tables 8 and 9) | `results/selector185_llm/selector_loop.json`, `selector_loop_gate_llm_scores.json`; `docs/selector_loop_185.md` |
+| Figure 3 and the loop, with both gates (text, Tables 9 and 10) | `results/selector185_llm/selector_loop.json`, `selector_loop_gate_llm_scores.json`; `docs/selector_loop_185.md` |
 | Table 3 (Codex) and the split in Section 4.4 | `results/codex_blocks/report_1000_hunks.json`; `docs/codex_blocks_run.md` |
 | Per pull request against per hunk; the ten-level pilot (Table 6) | `docs/outcome_table_first_run.md`, `docs/per_hunk_review_test.md` (Sections 1 and 19) |
 | The midpoint's numbers | `paper/midpoint/main.tex` |
@@ -60,4 +61,6 @@ team-contribution lines were confirmed by Michael on November 28, 2026.
 
 No result is new to this draft: every number is from a saved result or one of the documents above. The
 report does not claim that a selector saves tokens at equal quality, that context improves coverage, or
-that the loop's gain comes from the added context.
+that the loop's gain comes from the added context. For the fine-tuned selector it does not claim a win
+over random choice (it ties the 95th percentile at the main budget), or that the function label is the
+reason it does better than the positive label.
