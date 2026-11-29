@@ -25,6 +25,9 @@ No number, table value, citation or figure changed. The revisions:
 - Section 4.5 is titled "Observations (RQ3): ..." so the kickoff's "observations" are easy to find.
 - Section 3 gives the severity score as a formula; Appendix B lists the four other weightings.
 - Section 4.1 no longer mentions the 28-PR pilot (Section 3 already does).
+- The introduction's findings follow the order RQ1, RQ2, RQ3, then the room for improvement.
+- Section 4.5 says that the 86% and 72% are the 7B model's own yes answers, and Appendix C explains
+  why the shares upgraded under a budget (41.2% and 26.4%) are lower.
 
 Build with `latexmk -pdf main_v2.tex` (pdflatex) or `tectonic main_v2.tex`. The main text still ends
 on page 8 (13 pages in all), and the last build had no overfull-box warnings. Figure 3's legend still
