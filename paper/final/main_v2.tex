@@ -52,23 +52,8 @@ CodeReviewer \citep{li2022codereviewer} pre-trains models on review tasks using 
 \section{Method}
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[font=\scriptsize, node distance=3.4mm, >={Stealth[length=1.6mm]},
-  box/.style={draw=black!60, rounded corners=2pt, minimum height=9.5mm, text width=20.5mm, align=center, inner sep=1.5pt},
-  learn/.style={box, fill=blue!12}, frozen/.style={box, fill=black!10}]
-\node[box] (hunk) {One diff hunk\\and PR description};
-\node[learn, right=of hunk] (sel) {\textbf{Selector}\\small, learned};
-\node[box, right=of sel] (ctx) {\textbf{Context level}\\none, function, file, callees};
-\node[frozen, right=of ctx] (rev) {\textbf{Reviewer}\\\mbox{Qwen3.8-27B}\\frozen};
-\node[frozen, right=of rev] (judge) {\textbf{Judge}\\findings against reference comments};
-\node[learn, below=5.5mm of rev] (gate) {\textbf{Gate}\\review again, at a price?};
-\draw[->] (hunk) -- (sel);
-\draw[->] (sel) -- (ctx);
-\draw[->] (ctx) -- (rev);
-\draw[->] (rev) -- (judge);
-\draw[->] (rev) -- (gate);
-\draw[->] (gate) -| node[pos=0.75, left] {yes: one level up} (ctx);
-\end{tikzpicture}
-\caption{Overview of the system. The reviewer and the judge are never retrained; the selector and the gate are the only learned components. We run the reviewer and the judge once for every hunk at every level and store the results. All selectors and gates are trained and evaluated on this stored table.}
+\includegraphics[width=\textwidth]{figures/protocol.pdf}
+\caption{Overview of the method. The reviewer and the judge are frozen; the selector and the gate are learned and are evaluated on the stored table of reviews. Example hunk from FreeCAD\#21257; bars are mean input tokens per hunk; the chosen level and the finding's text are illustrative.}
 \label{fig:system}
 \end{figure}
 

@@ -1,0 +1,143 @@
+% Protocol figure, version 2 (November 29, 2026): the method as run in the final report.
+% Input (one diff hunk) -> Context Selector (ours, learned) -> Frozen reviewer, with the priced
+% gate -> Scoring. Same palette as protocol.tex (November 9), which showed the earlier per-PR
+% design with ten levels and the Codex /review rubric. Narrower canvas than protocol.tex so the
+% text stays readable at \textwidth in the NeurIPS report.
+% Real values: the diff lines (shortened with "...") and the PR title are from AACR-Bench
+% FreeCAD/FreeCAD#21257; the token bars are the mean input tokens per hunk over all 1,811
+% reviewed hunks (per-PR means of the report's Table 1 times 185/1,811); the counts in box III
+% are the report's. Illustrative: which level the hunk is upgraded to, and the finding's text.
+% Build: latexmk -pdf protocol_v2.tex
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesanspro}
+\usepackage[scaled=0.86]{beramono}
+\usepackage{amsmath,amssymb}
+\usepackage{fontawesome5}
+\usetikzlibrary{calc,arrows.meta,positioning}
+
+\definecolor{ink}{HTML}{1F2328}   \definecolor{grey}{HTML}{6E6A65}  \definecolor{hair}{HTML}{DEDAD4}
+\definecolor{inS}{HTML}{5C5751}   \definecolor{inF}{HTML}{FAF9F7}
+\definecolor{ourS}{HTML}{2E7D78}  \definecolor{ourF}{HTML}{EDF6F5}  \definecolor{ourD}{HTML}{1F5E5A}
+\definecolor{ourB}{HTML}{B5D8D4}
+\definecolor{llmS}{HTML}{4F5D8C}  \definecolor{llmF}{HTML}{F1F2F8}
+\definecolor{accC}{HTML}{E06A4E}
+\definecolor{lblG}{HTML}{2E7D78}  \definecolor{lblR}{HTML}{B4473A}  \definecolor{lblB}{HTML}{4F5D8C}
+\definecolor{addC}{HTML}{2F7D4F}  \definecolor{delC}{HTML}{C0392B}
+
+\tikzset{
+  >={Latex[length=2.4mm,width=1.9mm]},
+  column/.style 2 args={draw=#1, fill=#2, line width=0.9pt, rounded corners=7pt},
+  title/.style={font=\large\bfseries, anchor=north west, inner sep=0pt},
+  card/.style={draw=hair, fill=white, line width=0.7pt, rounded corners=4pt},
+  cardhead/.style={font=\small\bfseries, text=ink, anchor=north west, inner sep=0pt},
+  body/.style={font=\footnotesize, text=grey, anchor=north west, inner sep=0pt, align=left},
+  main/.style={->, line width=1.4pt, draw=ink, rounded corners=4pt},
+  inner/.style={->, line width=1.1pt, draw=ourD, rounded corners=3pt},
+}
+\newcommand{\dl}[1]{\textcolor{delC}{#1}}
+\newcommand{\al}[1]{\textcolor{addC}{#1}}
+
+\begin{document}
+\begin{tikzpicture}
+\def\top{0}\def\bot{-7.0}
+\def\rowY{-3.75}
+
+% 1 Input
+\draw[column={inS}{inF}] (0,\top) rectangle (3.75,\bot);
+\node[title, text=inS] at (0.25,-0.28) {Input};
+\draw[card] (0.18,-0.9) rectangle (3.57,-4.75);
+\node[cardhead] at (0.33,-1.05) {{\color{inS}\faFile*}\; Review request};
+\node[body, text=ink, text width=3.1cm] at (0.33,-1.55) {%
+  \textcolor{lblG}{\bfseries Prompt}\; AACR-Bench,\\one hunk per request\\[3pt]
+  \textcolor{lblR}{\bfseries PR}\; Fix hole centered on point edge case\\[3pt]
+  \textcolor{lblB}{\bfseries Diff hunk}\\[1pt]
+  {\ttfamily\fontsize{5.6}{7.2}\selectfont
+  \dl{- parentObj, sub, false, \ldots}\\
+  \al{+ parentObj, sub, nullptr, \ldots}\\
+  \al{+ Transform * (!sub));}}};
+\draw[card] (0.18,-4.95) rectangle (3.57,-6.82);
+\node[cardhead] at (0.33,-5.1) {{\color{inS}\faFolderOpen}\; Repository};
+\node[body, text width=3.1cm] at (0.33,-5.6) {{\ttfamily\color{ink}FreeCAD/}\\at the reviewed commit};
+
+% 2 Context selector
+\draw[column={ourS}{ourF}] (4.2,\top) rectangle (10.1,\bot);
+\node[title, text=ourD] at (4.45,-0.28) {Context Selector};
+\node[font=\footnotesize, text=grey, anchor=base west, inner sep=0pt] at (8.25,-0.62) {(ours)};
+\draw[card, draw=ourB] (4.4,-0.9) rectangle (8.15,-2.45);
+\node[cardhead] at (4.55,-1.05) {I\enspace Code graph};
+\node[body, text width=2.3cm] at (4.55,-1.5) {Codebase-Memory, tree-sitter, no LLM};
+\begin{scope}[shift={(7.5,-1.72)}, scale=0.45]
+  \foreach \a in {0,60,...,300}{\coordinate (o\a) at (\a+30:0.8);}
+  \foreach \a in {0,60,...,300}{\pgfmathtruncatemacro{\b}{mod(\a+60,360)}\draw[ourB, line width=0.8pt] (o\a) -- (o\b);}
+  \foreach \a in {0,60,...,300}{\draw[ourS!70, line width=0.9pt] (0,0) -- (o\a);}
+  \foreach \a in {0,120,240}{\fill[ourS] (o\a) circle (0.15);}
+  \foreach \a in {60,180,300}{\fill[white] (o\a) circle (0.15); \draw[ourS, line width=0.9pt] (o\a) circle (0.15);}
+  \fill[ourD] (0,0) circle (0.25);
+\end{scope}
+\node[circle, fill=ourD, text=white, minimum size=1.3cm, inner sep=0pt, align=center, font=\small\bfseries] (sel) at (9.15,-1.67)
+  {Selector\\[-3pt]$f_\theta$};
+\draw[inner] (8.15,-1.67) -- (sel.west);
+\draw[card, draw=ourB] (4.4,-2.65) rectangle (9.9,-5.05);
+\node[cardhead] at (4.55,-2.8) {II\enspace Four nested levels};
+\node[font=\scriptsize, text=grey, anchor=north east, inner sep=0pt] at (9.75,-2.85) {tokens per hunk};
+\draw[inner] (5.6,-2.45) -- (5.6,-2.65);
+\def\bx{6.2}
+\foreach \i/\n/\t/\lab in {1/none/972/972, 2/+ function/1582/1.6k, 3/+ file/2448/2.4k, 4/+ callees/3657/3.7k}{
+  \pgfmathsetmacro{\yy}{-3.3-0.45*(\i-1)}
+  \pgfmathsetmacro{\ww}{1.55*\t/3657}
+  \ifnum\i=2
+    \fill[accC, rounded corners=1.5pt] (\bx,\yy-0.13) rectangle ++(\ww,0.26);
+    \node[font=\footnotesize\bfseries, text=accC, anchor=west, inner sep=2pt] at (\bx+\ww,\yy) {\lab};
+    \node[font=\footnotesize\bfseries, text=accC, anchor=east, inner sep=0pt] at (\bx-0.1,\yy) {\n};
+  \else
+    \fill[ourB, rounded corners=1.5pt] (\bx,\yy-0.13) rectangle ++(\ww,0.26);
+    \node[font=\footnotesize, text=grey, anchor=west, inner sep=2pt] at (\bx+\ww,\yy) {\lab};
+    \node[font=\footnotesize, text=ink, anchor=east, inner sep=0pt] at (\bx-0.1,\yy) {\n};
+  \fi
+}
+\node[font=\scriptsize, text=grey, anchor=west, inner sep=0pt] at (\bx+1.55*972/3657+0.6,-3.3) {start};
+\draw[->, line width=1.1pt, draw=accC, dash pattern=on 4pt off 2.5pt, rounded corners=3pt]
+  (sel.south) -- (sel.south |- 0,\rowY) -- (\bx+1.55*1582/3657+0.75,\rowY);
+\node[font=\scriptsize\bfseries, text=accC, anchor=north, inner sep=2pt] at (8.55,\rowY) {upgrade};
+\node[font=\scriptsize, text=grey, anchor=north west, align=left, inner sep=0pt] at (8.6,-4.15) {top-ranked\\first, within\\a budget};
+\draw[card, draw=ourB] (4.4,-5.25) rectangle (9.9,-6.82);
+\node[cardhead] at (4.55,-5.4) {III\enspace Trained on a stored table};
+\node[body, text width=5.2cm] at (4.55,-5.85)
+  {7,244 reviews (1,811 hunks $\times$ 4 levels), judged against 1,419 reference comments};
+
+% 3 Reviewer and gate
+\draw[column={llmS}{llmF}] (11.45,\top) rectangle (14.15,\bot);
+\node[title, text=llmS] at (11.7,-0.28) {Reviewer};
+\node[card, draw=llmS!45, minimum width=2.35cm, minimum height=2.45cm, align=center, font=\footnotesize] (llm) at (12.8,\rowY+0.5)
+  {{\fontsize{20}{22}\selectfont\color{llmS}\faSnowflake}\\[4pt]
+   \textbf{\small Qwen3.8-27B}\\[1pt] {\color{grey}frozen,}\\ {\color{grey}thinking off}};
+\node[card, draw=ourS, fill=ourF, line width=0.9pt, minimum width=2.35cm, minimum height=1.45cm, align=center, font=\footnotesize] (gate) at (12.8,-5.95)
+  {\textbf{\small\color{ourD} Gate}\\[1pt]{\color{grey}review again}\\[-1pt]{\color{grey}at a price?}};
+\draw[inner] (llm.south) -- (gate.north);
+\draw[->, line width=1.1pt, draw=ourD, dash pattern=on 4pt off 2.5pt, rounded corners=3pt]
+  (gate.west) -- (10.55,-5.95) -- (10.55,-4.2) -- (9.9,-4.2);
+\node[font=\scriptsize, text=ourD, anchor=west, align=left, inner sep=1pt] at (10.6,-5.05) {\textbf{yes:}\\one level\\up};
+
+% 4 Scoring
+\draw[column={inS}{inF}] (14.6,\top) rectangle (18.35,\bot);
+\node[title, text=inS] at (14.85,-0.28) {Scoring};
+\draw[card] (14.78,-0.9) rectangle (18.17,-4.45);
+\node[cardhead] at (14.93,-1.05) {Findings};
+\node[anchor=north west, inner sep=0pt, align=left, font=\ttfamily\fontsize{5.8}{7.6}\selectfont, text=ink] at (14.93,-1.55) {%
+  <diff>\\ \al{+ Transform * (!sub));}\\ </diff>\\ <side>right</side>\\ <note>\textcolor{grey}{\ldots}</note>\\ <end />};
+\node[body, text width=3.1cm, font=\scriptsize] at (14.93,-3.55)
+  {AACR-Bench tag format; counted only if it quotes this hunk};
+\draw[card] (14.78,-4.75) rectangle (18.17,-6.82);
+\node[cardhead] at (14.93,-4.9) {{\color{inS}\faBalanceScale}\; Judge};
+\node[body, text width=3.1cm] at (14.93,-5.4)
+  {Same issue as a\\reference comment?\\[2pt]\textcolor{ink}{$\to$ recall, severity\\\phantom{$\to$} score, cost}};
+\draw[main, line width=1.1pt] (16.47,-4.45) -- (16.47,-4.75);
+
+% main arrows
+\draw[main] (3.57,-1.67) -- (4.4,-1.67);
+\draw[main] (3.57,-5.85) -- (4.0,-5.85) -- (4.0,-2.0) -- (4.4,-2.0);
+\draw[main, draw=accC] (9.9,\rowY) -- node[font=\scriptsize\bfseries, text=accC, above=2pt, align=center, pos=0.5]{+ function\\{\mdseries $\approx$1.6k}} (llm.west |- 0,\rowY);
+\draw[main] (llm.east |- 0,\rowY) -- (14.78,\rowY);
+\end{tikzpicture}
+\end{document}

@@ -71,3 +71,14 @@ Bottom: (5) the label level is the smallest nested level that contains every in-
 PR, input = the PR and its input-side features (no solution), target = the label level, and
 the selector learns x -> level. Which comments each item supports, and so the label, is
 illustrative.
+
+## Protocol figure, version 2 (November 29, 2026)
+
+`protocol_v2.tex` (`.pdf`, `.png`) redraws the protocol figure for the method as run in the final
+report: one request per diff hunk with the AACR-Bench prompt, four nested levels (none, function,
+file, callees) with the mean input tokens per hunk, the selector upgrading top-ranked hunks within a
+token budget, the stored table of 7,244 reviews, the priced gate, and the judge. It is Figure 1 of
+`paper/final/main_v2.tex` (copied to `paper/final/figures/protocol.pdf`). The canvas is narrower than
+`protocol.tex` so its text stays readable at the report's text width. The diff lines (shortened)
+and PR title are from FreeCAD/FreeCAD#21257; the chosen level and the finding's text are illustrative.
+`protocol.tex` above is kept unchanged as the November 9 version.
