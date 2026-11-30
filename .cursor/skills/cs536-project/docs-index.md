@@ -9,6 +9,7 @@ also be read; distinguish official guidance from historical handoffs.
 |------|----------|
 | `docs/report_format/README.md` and `docs/report_format/neurips_2026/` | User-selected NeurIPS 2026 report format: original LaTeX template, style and checklist; supersedes writing skills’ IEEE defaults while course page limits still apply |
 | `docs/MLII_fall2026_project_kickoff.pdf` | Course values, allowed project types, compute/data rules, grading, proposal/midpoint/final requirements, team rules |
+| `docs/final_project_submission_instructions.md` | Official course instructions for the final deliverables (added Nov 30, 2026), with the announcement's text: report due Dec 1 at 10 am, no penalty until Dec 3 at 10 am, then 5% a day; 5–8 pages NeurIPS-style plus an unlimited appendix, with a GitHub link showing progress since the midterm and a section on every member's contributions; a 10-minute talk at the showcase on Dec 3, 12–3 pm in CoRE 301, at most 10–12 slides, six things to cover including every member's contributions, every member speaks; slides pasted into the class's shared Google Slides deck by 11:45 am on Dec 3 (the link is not stored: the repository is public); no lecture on Dec 7, last lecture Dec 10 on Zoom. Supersedes the final-milestone dates in the kickoff checklist below and in the roadmap |
 | `docs/initial_investigation_context.md` | Historical investigation, professor feedback, decisions, and handoff context; verify historical observations against current sources |
 | `docs/context_selection_proposal_detailed.docx` | Current proposal: learned per-diff context selection, ContextCRBench, frozen Qwen reviewer, accuracy-cost evaluation, leakage rules, timeline, success criteria |
 | `docs/outcome_table_first_run.md` | First outcome table (Nov 14, 2026): 1,850 cells reviewed by Qwen3.8-27B, the malformed replies and their cause, the retry rule and its result, the 41 cells left out, the judge run, and the first per-level results (recall about 6 to 7% at every level; judge not yet validated). Section 11 records three later checks: how few files the reviewer comments on, the AACR-Bench paper's own prompt for plain LLMs, and AACR-Bench's v2 reference set with the table re-scored on it |
@@ -44,11 +45,15 @@ Re-list `docs/` if the folder may have changed. Prefer the newest dated proposal
 - GitHub link
 - A negative result is fine. No baseline is not.
 
-**Final report + talk (5–8 pages NeurIPS-style + unlimited appendix, ~Tue Dec 1 / talks Dec 3, 7, 10, 40 pts)**
+**Final report + talk (5–8 pages NeurIPS-style + unlimited appendix, due Tue Dec 1 at 10 am, no penalty until Thu Dec 3 at 10 am; 10-minute talk at the showcase on Thu Dec 3, 40 pts)**
 
-- Motivation, methods, results, experiments, observations, lessons
-- GitHub link
-- Every teammate presents and answers questions
+Updated from `docs/final_project_submission_instructions.md`, which has the details.
+
+- Motivation and problem statement, methods, main results and experiments, conclusions or observations, lessons learned
+- GitHub link with progress since the midterm; a small section on every member's contributions
+- Talk: at most 10–12 slides (appendix slides unlimited), covering motivation, problem formulation, methods, the most interesting results, conclusions and future work, and every member's contributions
+- Every teammate speaks and answers questions; no reading from a script
+- Slides pasted into the class's shared Google Slides deck by 11:45 am on Dec 3
 
 ## Proposal phases (implementation order)
 

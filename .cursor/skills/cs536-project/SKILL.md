@@ -92,7 +92,7 @@ Audit and download ContextCRBench, verify its task mapping and chronology, then 
 
 ## Writing course documents
 
-When drafting the proposal, midpoint check-in, or final report, follow the kickoff milestone checklist in [docs-index.md](docs-index.md). Acknowledge people, tools, prior code, and LLM assistance.
+When drafting the proposal, midpoint check-in, or final report, follow the kickoff milestone checklist in [docs-index.md](docs-index.md). For the final report, talk and slides, also follow `docs/final_project_submission_instructions.md`, the course's instructions of November 30, 2026; they replace the kickoff's final dates. Acknowledge people, tools, prior code, and LLM assistance.
 
 For LaTeX writing, editing, compilation or review, first follow the mandatory
 LaTeX workflow in root `AGENTS.md`. Read
