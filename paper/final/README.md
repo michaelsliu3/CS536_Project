@@ -1,12 +1,14 @@
 # Final report
 
-**The report is `main_v2.tex`** (PDF: `main_v2.pdf`), with `references.bib` and the figures under `figures/`.
+**The report is `CS536_Final_Report.tex`** (PDF: `CS536_Final_Report.pdf`), with `references.bib` and the figures under `figures/`.
 It is the course's final report: 5 to 8 pages in the NeurIPS-style template, unlimited appendix, link to
 the repository; content: motivation, methods, main results, experiments, observations, lessons learned.
 The main text ends on page 8; references and two appendices follow (12 pages in all).
 
 The first version, `main.tex` with `main.pdf` (November 28 and 29, 2026), was removed on December 3, 2026
-because `main_v2.tex` is the report that is handed in. It remains in git history (last at commit `da9f3c4`).
+because the second version is the report that is handed in. It remains in git history (last at commit `da9f3c4`).
+The report was called `main_v2.tex` until December 3, 2026, when it was renamed to match the deck
+(`presentations/CS536_Final_Presentation.pptx`); its earlier history is under that name.
 
 ## Rules the report follows (Michael, December 3, 2026)
 
@@ -28,6 +30,10 @@ because `main_v2.tex` is the report that is handed in. It remains in git history
   possible, and summarises the gate's 36 inputs (full list in Appendix A, Table 4).
 - The limitations name the time and hardware (one RTX PRO 6000 with 96 GB of video memory, 110 GB of
   system memory) and say that a stronger reviewer, open or closed-weight, can replace the 27B model.
+  They also say that the dataset is small and needed a lot of preparation, and that better results
+  need more data and time. The preparation steps are listed in Appendix A ("Preparing the data",
+  from `scripts/dataset/build_dataset.py`), with what a larger benchmark such as ContextCRBench would
+  need on top (from the header of `src/tracer_context/ccrb.py`).
 - CodeReviewer is not cited and has no entry in `references.bib`.
 
 Earlier decisions that still hold: the kickoff's "observations" are Section 4.5 (RQ3) and its "lessons
@@ -39,7 +45,7 @@ citation (`neurips_unsrt.bst`).
 ```bash
 .venv/bin/python paper/final/token_costs.py      # figures/token_numbers.json: every cost, in tokens
 .venv/bin/python paper/final/make_figures.py     # figures/levels.pdf, figures/frontier.pdf, figures/numbers.json
-cd paper/final && tectonic main_v2.tex           # main_v2.pdf; runs BibTeX and the extra passes itself
+cd paper/final && tectonic CS536_Final_Report.tex   # CS536_Final_Report.pdf; runs BibTeX and the extra passes itself
 ```
 
 Neither script calls a model. They read the report on all 185 pull requests

@@ -2422,7 +2422,7 @@ After (v2): one forward pass with forced prefix '{"is_merged":' -> score s = z_t
 - `paper/midpoint/main.tex` for style and author block.
 - The `empirical-paper-writer` and `results-backfill` skills.
 
-**Report.** `paper/final/main_v2.tex`, NeurIPS 2026 non-anonymous mode, 5-8 pages plus an appendix. Outline:
+**Report.** `paper/final/CS536_Final_Report.tex`, NeurIPS 2026 non-anonymous mode, 5-8 pages plus an appendix. Outline:
 1. Motivation and research question.
 2. Related work: ContextCRBench, Repoformer, RECOMP, Shi et al., and QLoRA for the pilot.
 3. Data and label repair: the midpoint failure, the v2 taxonomy, before/after counts, and the A9 examples.
