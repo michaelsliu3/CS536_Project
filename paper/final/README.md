@@ -1,49 +1,52 @@
-# Final report draft
+# Final report
 
-Main source: `main.tex`, with `references.bib` and the figures under `figures/`. This is the course's
-final report (kickoff: 5 to 8 pages in the NeurIPS-style template, unlimited appendix, link to the
-repository; content: motivation, methods, main results, experiments, observations, lessons learned).
-First draft written on November 28, 2026; the fine-tuned 7B selector was added on November 29.
+**The report is `main_v2.tex`** (PDF: `main_v2.pdf`), with `references.bib` and the figures under `figures/`.
+It is the course's final report: 5 to 8 pages in the NeurIPS-style template, unlimited appendix, link to
+the repository; content: motivation, methods, main results, experiments, observations, lessons learned.
+The main text ends on page 8; references and two appendices follow (12 pages in all).
 
-The main text ends on page 8; references and three appendices follow (13 pages in all).
-The kickoff's "observations" are Section 4.5 (RQ3) and its "lessons learned" are a paragraph of the
-conclusion; at Michael's request on November 28 they are no longer sections of their own.
-On November 28 the whole text was reworded in plainer language at Michael's request; no number,
-citation or table changed.
+The first version, `main.tex` with `main.pdf` (November 28 and 29, 2026), was removed on December 3, 2026
+because `main_v2.tex` is the report that is handed in. It remains in git history (last at commit `da9f3c4`).
 
-## Revised version (`main_v2.tex`)
+## Rules the report follows (Michael, December 3, 2026)
 
-`main_v2.tex` is a copy of `main.tex` revised by Li-Hua on November 29, 2026; `main.tex` is unchanged.
-No number, table value, citation or figure changed. The revisions:
+- **Only the final setup and the full dataset.** Every result is on all 185 pull requests. The report
+  does not mention earlier setups or partial runs (the first 93 and the other 92 pull requests, one
+  request per pull request, the ten-level pilot, the midpoint pilot, the proposal's plan). Those are
+  recorded in the documents under `docs/`.
+- **Cost is counted in tokens, never in money.** Cost is the input plus output tokens the model server
+  counted, over every request made for a hunk, given as a multiple of one review per hunk with no
+  context (2.47 million tokens). `token_costs.py` recounts every cost this way from the saved reviews.
+  The run records under `docs/` still use the dollar-weighted cost of the analysis scripts, so their
+  multiples differ (for example 1.32 there against 1.50 here for the function level).
+- **Plain terms.** "Best possible choice" (made with the outcomes known) in place of "oracle"; the loop's
+  "threshold" in place of its "price"; the judge is named as Qwen3.8-27B.
+- **The introduction** gives what was done before and what the report adds, then the research
+  questions (second to last paragraph), then the contributions and results (last paragraph).
+- The method states the recall, precision, severity-score and AUC formulas, says that the severity
+  weights (5, 2, 0.5) are hyperparameters we chose, describes the outcome table and what it makes
+  possible, and summarises the gate's 36 inputs (full list in Appendix A, Table 4).
+- The limitations name the time and hardware (one RTX PRO 6000 with 96 GB of video memory, 110 GB of
+  system memory) and say that a stronger reviewer, open or closed-weight, can replace the 27B model.
+- CodeReviewer is not cited and has no entry in `references.bib`.
 
-- A shorter abstract (method, main findings and conclusion), written in the same voice as the body.
-- Sections 1 to 6 and the appendices reworded in a formal academic voice, with consistent terms:
-  "oracle" for the hindsight policies, "hunk features", "random selection", "stored table".
-- References numbered in order of citation, with initials for first names and a `\small` reference
-  list, as in the NeurIPS template's example (`neurips_unsrt.bst`, a copy of natbib's `unsrtnat.bst`
-  with only the name format changed).
-- Section 4.5 is titled "Observations (RQ3): ..." so the kickoff's "observations" are easy to find.
-- Section 3 gives the severity score as a formula; Appendix B lists the four other weightings.
-- Section 4.1 no longer mentions the 28-PR pilot (Section 3 already does).
-- The introduction's findings follow the order RQ1, RQ2, RQ3, then the room for improvement.
-- Section 4.5 says that the 86% and 72% are the 7B model's own yes answers, and Appendix C explains
-  why the shares upgraded under a budget (41.2% and 26.4%) are lower.
-
-Build with `latexmk -pdf main_v2.tex` (pdflatex) or `tectonic main_v2.tex`. The main text still ends
-on page 8 (13 pages in all), and the last build had no overfull-box warnings. Figure 3's legend still
-says "hindsight"; its caption reads "hindsight (oracle)".
+Earlier decisions that still hold: the kickoff's "observations" are Section 4.5 (RQ3) and its "lessons
+learned" are a paragraph of the conclusion; the wording is plain; references are numbered in order of
+citation (`neurips_unsrt.bst`).
 
 ## Build
 
 ```bash
+.venv/bin/python paper/final/token_costs.py      # figures/token_numbers.json: every cost, in tokens
 .venv/bin/python paper/final/make_figures.py     # figures/levels.pdf, figures/frontier.pdf, figures/numbers.json
-cd paper/final && tectonic main.tex               # main.pdf; runs BibTeX and the extra passes itself
+cd paper/final && tectonic main_v2.tex           # main_v2.pdf; runs BibTeX and the extra passes itself
 ```
 
-`make_figures.py` calls no model. It reads the confirmation run's report
-(`data/aacr_hunk/outcomes/qwen3.8-27b_aacr-hunk_kept4/confirmation_report.json`, local), the selectors'
-budget table and the loop's report (`results/selector185_llm/`), and the saved reviews. The last build had
-no overfull-box warnings.
+Neither script calls a model. They read the report on all 185 pull requests
+(`data/aacr_hunk/outcomes/qwen3.8-27b_aacr-hunk_kept4/confirmation_report.json`, local; only its
+full-dataset part is used), the selectors' saved scores and budget table (`results/selector185_llm*/`),
+the saved reviews, and the Codex report (`results/codex_blocks/report_1000_hunks.json`). The last build
+had no overfull-box warnings. `figures/protocol.pdf` (Figure 1) is a copy of `protocol/protocol_v2.pdf`.
 
 `neurips_2026.sty` is copied unchanged from `docs/report_format/neurips_2026/`. As in the midpoint report,
 the style runs in `nonanonymous` mode with line numbers off and the conference notice suppressed; margins
@@ -53,15 +56,14 @@ and fonts are untouched. The conference checklist is not included.
 
 | Part of the report | Source |
 |---|---|
-| Table 1, Figure 2, groups, wording (levels on the first 93, the new 92 and all 185) | `docs/aacr_confirmation_run.md`; `scripts/analysis/confirmation_run_report.py` |
-| Table 2 (selectors on all 185) and the must-fix paragraph | `results/selector185_llm/llm_auc.csv`, `llm_budget_table.csv`; `docs/selector185_must_fix.md` |
-| The fine-tuned 7B selector: the first two rows of Table 2, its paragraph in Section 4.2, Table 8 and the appendix paragraphs | `results/selector185_llm_yesno/` (positive label) and `results/selector185_llm_yesno_function/` (function label): `llm_auc.csv`, `llm_budget_table.csv`, `llm_bootstrap.csv`, the training logs; `docs/selector_yesno_lora_run.md` |
-| The 21 selectors on the first 93 (text and Table 7) | `docs/selector50_run.md` |
-| Figure 3 and the loop, with both gates (text, Tables 9 and 10) | `results/selector185_llm/selector_loop.json`, `selector_loop_gate_llm_scores.json`; `docs/selector_loop_185.md` |
+| Table 1 (recall, precision, severity score), Figure 3 and Table 5 (groups), wording | the `all` part of `confirmation_report.json`; `scripts/analysis/confirmation_run_report.py`; `docs/aacr_confirmation_run.md` |
+| Every token count and token multiple (Tables 1, 2, 3, 6, 7, Figure 2 and the text) | `paper/final/token_costs.py`, written to `figures/token_numbers.json` |
+| Table 2 (selectors) and the must-fix paragraph | `results/selector185_llm/llm_auc.csv`, `llm_budget_table.csv`; `docs/selector185_must_fix.md` |
+| The fine-tuned 7B selector: the first two rows of Table 2, its paragraph in Section 4.2, Table 6 and the appendix paragraphs | `results/selector185_llm_yesno/` (positive label) and `results/selector185_llm_yesno_function/` (function label); `docs/selector_yesno_lora_run.md` |
+| Figure 2 and the loop, with both gates (text, Tables 7 and 8) | which hunks are reviewed again and what they cover: `scripts/analysis/selector_loop.py` (`docs/selector_loop_185.md`); the token axis and the equal-token comparisons: `token_costs.py` |
+| The gate's inputs (Table 4) | `features` in `scripts/analysis/selector_checks.py` and `gate_inputs` in `scripts/analysis/selector_loop.py` |
 | Table 3 (Codex) and the split in Section 4.4 | `results/codex_blocks/report_1000_hunks.json`; `docs/codex_blocks_run.md` |
-| Per pull request against per hunk; the ten-level pilot (Table 6) | `docs/outcome_table_first_run.md`, `docs/per_hunk_review_test.md` (Sections 1 and 19) |
-| The midpoint's numbers | `paper/midpoint/main.tex` |
-| The proposal's plan (Table 4) | `docs/context_selection_proposal_detailed.docx` |
+| Run times (Section 5, Appendix A) | `docs/aacr_confirmation_run.md`, `docs/codex_blocks_run.md`, `docs/selector_yesno_lora_run.md`; the server's memory sizes are as Michael gave them |
 
 ## Still provisional
 
@@ -81,7 +83,7 @@ team-contribution lines were confirmed by Michael on November 28, 2026.
 
 ## Not claimed
 
-No result is new to this draft: every number is from a saved result or one of the documents above. The
+Every number is from a saved result or one of the documents above; the token counts and the equal-token comparisons of the loop were recomputed from the saved reviews on December 3, 2026. The
 report does not claim that a selector saves tokens at equal quality, that context improves coverage, or
 that the loop's gain comes from the added context. For the fine-tuned selector it does not claim a win
 over random choice (it ties the 95th percentile at the main budget), or that the function label is the

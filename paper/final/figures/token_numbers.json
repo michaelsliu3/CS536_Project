@@ -1,0 +1,1006 @@
+{
+ "hunks": 1811,
+ "prs": 185,
+ "references": 1419,
+ "unit": "input plus output tokens, as the server counted them",
+ "levels": {
+  "H01_min": {
+   "covered": 742,
+   "recall": 0.5229034531360113,
+   "score": 0.5781659388646289,
+   "input_per_hunk": 971.466593042518,
+   "output_per_hunk": 392.24130314743235,
+   "input_per_pr": 9509.87027027027,
+   "tokens_per_pr": 13349.594594594595,
+   "times_none": 1.0,
+   "times_none_input_only": 1.0
+  },
+  "H02_function": {
+   "covered": 753,
+   "recall": 0.5306553911205074,
+   "score": 0.5889374090247452,
+   "input_per_hunk": 1581.5367200441744,
+   "output_per_hunk": 457.4820541137493,
+   "input_per_pr": 15481.962162162163,
+   "tokens_per_pr": 19960.34054054054,
+   "times_none": 1.4952020002631925,
+   "times_none_input_only": 1.6279887866148741
+  },
+  "H03_file": {
+   "covered": 742,
+   "recall": 0.5229034531360113,
+   "score": 0.5973799126637555,
+   "input_per_hunk": 2448.036443953617,
+   "output_per_hunk": 525.5240198785201,
+   "input_per_pr": 23964.29189189189,
+   "tokens_per_pr": 29108.745945945946,
+   "times_none": 2.180496624049723,
+   "times_none_input_only": 2.519938885686905
+  },
+  "H04_callees1": {
+   "covered": 755,
+   "recall": 0.5320648343904157,
+   "score": 0.5988355167394469,
+   "input_per_hunk": 3656.674765323026,
+   "output_per_hunk": 538.9348426283821,
+   "input_per_pr": 35795.88108108108,
+   "tokens_per_pr": 41071.616216216215,
+   "times_none": 3.076618988328424,
+   "times_none_input_only": 3.7640766975534947
+  }
+ },
+ "selectors": {
+  "untrained 7B": {
+   "column": "score|zero-shot 7B",
+   "budgets": {
+    "0.1": {
+     "covered": 753,
+     "score": 0.5883551673944687,
+     "upgraded": 145,
+     "times_none": 1.045585755210706,
+     "times_none_input_only": 1.062675138092656
+    },
+    "0.2": {
+     "covered": 766,
+     "score": 0.6008733624454149,
+     "upgraded": 303,
+     "times_none": 1.0916727909542754,
+     "times_none_input_only": 1.1253946113454811
+    },
+    "0.3": {
+     "covered": 759,
+     "score": 0.5944687045123727,
+     "upgraded": 491,
+     "times_none": 1.1424082116067904,
+     "times_none_input_only": 1.188378390360854
+    },
+    "0.4": {
+     "covered": 763,
+     "score": 0.5950509461426492,
+     "upgraded": 647,
+     "times_none": 1.1967461305637381,
+     "times_none_input_only": 1.2511728923462735
+    },
+    "0.5": {
+     "covered": 762,
+     "score": 0.5956331877729257,
+     "upgraded": 816,
+     "times_none": 1.2489598833854656,
+     "times_none_input_only": 1.313702520169656
+    },
+    "0.7": {
+     "covered": 760,
+     "score": 0.5915574963609899,
+     "upgraded": 1214,
+     "times_none": 1.3483859212244527,
+     "times_none_input_only": 1.4393563216822807
+    }
+   }
+  },
+  "7B fine-tuned, positive label": {
+   "column": "score|LoRA yes/no 7B",
+   "budgets": {
+    "0.1": {
+     "covered": 757,
+     "score": 0.5903930131004367,
+     "upgraded": 155,
+     "times_none": 1.0493562918197739,
+     "times_none_input_only": 1.0626342133294226
+    },
+    "0.2": {
+     "covered": 763,
+     "score": 0.5947598253275109,
+     "upgraded": 273,
+     "times_none": 1.097842833571219,
+     "times_none_input_only": 1.1245488329053286
+    },
+    "0.3": {
+     "covered": 762,
+     "score": 0.5918486171761281,
+     "upgraded": 432,
+     "times_none": 1.1479494265439785,
+     "times_none_input_only": 1.1883022248292812
+    },
+    "0.4": {
+     "covered": 756,
+     "score": 0.5883551673944687,
+     "upgraded": 580,
+     "times_none": 1.1981349772743377,
+     "times_none_input_only": 1.251025676878532
+    },
+    "0.5": {
+     "covered": 760,
+     "score": 0.5912663755458515,
+     "upgraded": 782,
+     "times_none": 1.2489347788676648,
+     "times_none_input_only": 1.3130670495405627
+    },
+    "0.7": {
+     "covered": 758,
+     "score": 0.5935953420669577,
+     "upgraded": 1149,
+     "times_none": 1.3467269984917043,
+     "times_none_input_only": 1.4385588571987227
+    }
+   }
+  },
+  "7B fine-tuned, function label": {
+   "column": "score|LoRA yes/no 7B",
+   "budgets": {
+    "0.1": {
+     "covered": 753,
+     "score": 0.5848617176128094,
+     "upgraded": 145,
+     "times_none": 1.04830271189529,
+     "times_none_input_only": 1.0615246975262118
+    },
+    "0.2": {
+     "covered": 769,
+     "score": 0.5997088791848617,
+     "upgraded": 300,
+     "times_none": 1.1014914917954792,
+     "times_none_input_only": 1.1251303055829334
+    },
+    "0.3": {
+     "covered": 765,
+     "score": 0.5976710334788937,
+     "upgraded": 445,
+     "times_none": 1.1493184325872838,
+     "times_none_input_only": 1.1882175333053682
+    },
+    "0.4": {
+     "covered": 770,
+     "score": 0.5988355167394469,
+     "upgraded": 587,
+     "times_none": 1.1902711895289866,
+     "times_none_input_only": 1.2424712645638158
+    },
+    "0.5": {
+     "covered": 758,
+     "score": 0.5892285298398835,
+     "upgraded": 754,
+     "times_none": 1.2453330903863868,
+     "times_none_input_only": 1.313719003754847
+    },
+    "0.7": {
+     "covered": 760,
+     "score": 0.5935953420669577,
+     "upgraded": 1119,
+     "times_none": 1.3439594278599412,
+     "times_none_input_only": 1.4390948579171796
+    }
+   }
+  }
+ },
+ "loop": {
+  "hunks": 1811,
+  "prs": 185,
+  "references": 1419,
+  "levels": [
+   "H01_min",
+   "H02_function",
+   "H03_file",
+   "H04_callees1"
+  ],
+  "gates": [
+   {
+    "from": "H01_min",
+    "to": "H02_function",
+    "adds_a_catch": 215,
+    "auc": [
+     0.641939150201084,
+     0.603481401883666,
+     0.6752776170025399
+    ],
+    "auc_changed_lines_alone": 0.5806186979075596,
+    "share_above_zero": 1.0,
+    "auc_facts_only": 0.6275601795185638,
+    "auc_review_only": 0.6027874919857784,
+    "auc_start_selector": 0.6039400827650522
+   },
+   {
+    "from": "H02_function",
+    "to": "H03_file",
+    "adds_a_catch": 145,
+    "auc": [
+     0.5317506312869975,
+     0.4662000417289174,
+     0.6075823374886119
+    ],
+    "auc_changed_lines_alone": 0.5816078155400091,
+    "share_above_zero": 1.0,
+    "auc_facts_only": 0.5406590222295815,
+    "auc_review_only": 0.4995508548246885,
+    "auc_start_selector": 0.5260566295483711
+   },
+   {
+    "from": "H03_file",
+    "to": "H04_callees1",
+    "adds_a_catch": 68,
+    "auc": [
+     0.7194323512537545,
+     0.6585362115724535,
+     0.7877219047297921
+    ],
+    "auc_changed_lines_alone": 0.5767059835982585,
+    "share_above_zero": 1.0,
+    "auc_facts_only": 0.7015541156221525,
+    "auc_review_only": 0.6121755931288178,
+    "auc_start_selector": 0.6928934224292127
+   }
+  ],
+  "rows": [
+   {
+    "start": "no context",
+    "policy": "no loop",
+    "price": null,
+    "covered": 742,
+    "recall": 0.5229034531360113,
+    "score": 0.5781659388646289,
+    "requests": 1811,
+    "extra_requests": 0,
+    "hunks_with_more": 0,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "cost_per_pr": 0.013349594594594593
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 2% of hunks up from no context",
+    "price": 0.3888106896344534,
+    "covered": 760,
+    "recall": 0.5355884425651868,
+    "score": 0.5921397379912664,
+    "requests": 1851,
+    "extra_requests": 40,
+    "hunks_with_more": 37,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1774,
+     35,
+     1,
+     1
+    ],
+    "cost_per_pr": 0.014471291891891891,
+    "equal_cost": {
+     "random_covered_mean": 751.814,
+     "random_covered_p95": 757.0,
+     "random_as_good": 0.016,
+     "random_hunks_with_more": 101.846,
+     "largest_first_covered": 756,
+     "largest_first_hunks_with_more": 29
+    },
+    "tokens_per_extra_comment_times_first_pass": 3.463689846729721,
+    "new_comments_per_extra_review": 0.45
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 5% of hunks up from no context",
+    "price": 0.28554933704297725,
+    "covered": 780,
+    "recall": 0.5496828752642706,
+    "score": 0.6075691411935954,
+    "requests": 1920,
+    "extra_requests": 109,
+    "hunks_with_more": 91,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1720,
+     75,
+     14,
+     2
+    ],
+    "cost_per_pr": 0.015919075675675676,
+    "equal_cost": {
+     "random_covered_mean": 764.202,
+     "random_covered_p95": 772.05,
+     "random_as_good": 0.002,
+     "random_hunks_with_more": 233.262,
+     "largest_first_covered": 776,
+     "largest_first_hunks_with_more": 108
+    },
+    "tokens_per_extra_comment_times_first_pass": 3.7583537573929693,
+    "new_comments_per_extra_review": 0.3486238532110092
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 10% of hunks up from no context",
+    "price": 0.22732230533342787,
+    "covered": 793,
+    "recall": 0.5588442565186751,
+    "score": 0.6192139737991267,
+    "requests": 2029,
+    "extra_requests": 218,
+    "hunks_with_more": 182,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1629,
+     150,
+     28,
+     4
+    ],
+    "cost_per_pr": 0.017590551351351354,
+    "equal_cost": {
+     "random_covered_mean": 778.154,
+     "random_covered_p95": 788.0,
+     "random_as_good": 0.01,
+     "random_hunks_with_more": 384.878,
+     "largest_first_covered": 793,
+     "largest_first_hunks_with_more": 230
+    },
+    "tokens_per_extra_comment_times_first_pass": 4.621995265313353,
+    "new_comments_per_extra_review": 0.23394495412844038
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 20% of hunks up from no context",
+    "price": 0.16937784354276042,
+    "covered": 820,
+    "recall": 0.5778717406624383,
+    "score": 0.6366812227074236,
+    "requests": 2302,
+    "extra_requests": 491,
+    "hunks_with_more": 363,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1448,
+     251,
+     96,
+     16
+    ],
+    "cost_per_pr": 0.022118940540540543,
+    "equal_cost": {
+     "random_covered_mean": 814.256,
+     "random_covered_p95": 824.05,
+     "random_as_good": 0.218,
+     "random_hunks_with_more": 794.582,
+     "largest_first_covered": 828,
+     "largest_first_hunks_with_more": 635
+    },
+    "tokens_per_extra_comment_times_first_pass": 6.248969840057334,
+    "new_comments_per_extra_review": 0.15885947046843177
+   },
+   {
+    "start": "selector",
+    "policy": "no loop",
+    "price": null,
+    "covered": 759,
+    "recall": 0.5348837209302325,
+    "score": 0.5944687045123727,
+    "requests": 1811,
+    "extra_requests": 0,
+    "hunks_with_more": 0,
+    "starts": [
+     1320,
+     491,
+     0,
+     0
+    ],
+    "depths": [
+     1320,
+     491,
+     0,
+     0
+    ],
+    "cost_per_pr": 0.015250686486486486
+   },
+   {
+    "start": "selector",
+    "policy": "loop at the price that sends 2% of hunks up from no context",
+    "price": 0.3888106896344534,
+    "covered": 773,
+    "recall": 0.5447498238195913,
+    "score": 0.607278020378457,
+    "requests": 1845,
+    "extra_requests": 34,
+    "hunks_with_more": 32,
+    "starts": [
+     1320,
+     491,
+     0,
+     0
+    ],
+    "depths": [
+     1293,
+     512,
+     5,
+     1
+    ],
+    "cost_per_pr": 0.016271264864864864,
+    "equal_cost": {
+     "random_covered_mean": 765.998,
+     "random_covered_p95": 770.0,
+     "random_as_good": 0.014,
+     "random_hunks_with_more": 83.054,
+     "largest_first_covered": 770,
+     "largest_first_hunks_with_more": 23
+    }
+   },
+   {
+    "start": "selector",
+    "policy": "loop at the price that sends 5% of hunks up from no context",
+    "price": 0.28554933704297725,
+    "covered": 785,
+    "recall": 0.5532064834390416,
+    "score": 0.613391557496361,
+    "requests": 1893,
+    "extra_requests": 82,
+    "hunks_with_more": 71,
+    "starts": [
+     1320,
+     491,
+     0,
+     0
+    ],
+    "depths": [
+     1264,
+     523,
+     22,
+     2
+    ],
+    "cost_per_pr": 0.017246594594594596,
+    "equal_cost": {
+     "random_covered_mean": 772.492,
+     "random_covered_p95": 779.0,
+     "random_as_good": 0.006,
+     "random_hunks_with_more": 162.488,
+     "largest_first_covered": 783,
+     "largest_first_hunks_with_more": 66
+    }
+   },
+   {
+    "start": "selector",
+    "policy": "loop at the price that sends 10% of hunks up from no context",
+    "price": 0.22732230533342787,
+    "covered": 798,
+    "recall": 0.5623678646934461,
+    "score": 0.6250363901018923,
+    "requests": 1969,
+    "extra_requests": 158,
+    "hunks_with_more": 136,
+    "starts": [
+     1320,
+     491,
+     0,
+     0
+    ],
+    "depths": [
+     1208,
+     562,
+     36,
+     5
+    ],
+    "cost_per_pr": 0.018488924324324325,
+    "equal_cost": {
+     "random_covered_mean": 780.776,
+     "random_covered_p95": 788.0,
+     "random_as_good": 0.002,
+     "random_hunks_with_more": 263.506,
+     "largest_first_covered": 796,
+     "largest_first_hunks_with_more": 134
+    }
+   },
+   {
+    "start": "selector",
+    "policy": "loop at the price that sends 20% of hunks up from no context",
+    "price": 0.16937784354276042,
+    "covered": 821,
+    "recall": 0.5785764622973926,
+    "score": 0.6387190684133915,
+    "requests": 2189,
+    "extra_requests": 378,
+    "hunks_with_more": 293,
+    "starts": [
+     1320,
+     491,
+     0,
+     0
+    ],
+    "depths": [
+     1087,
+     598,
+     107,
+     19
+    ],
+    "cost_per_pr": 0.022385054054054054,
+    "equal_cost": {
+     "random_covered_mean": 805.452,
+     "random_covered_p95": 815.0,
+     "random_as_good": 0.008,
+     "random_hunks_with_more": 579.974,
+     "largest_first_covered": 824,
+     "largest_first_hunks_with_more": 400
+    }
+   },
+   {
+    "start": "no context",
+    "policy": "loop with a gate that knows the answer (hindsight)",
+    "price": null,
+    "covered": 908,
+    "recall": 0.6398872445384073,
+    "score": 0.7045123726346434,
+    "requests": 2044,
+    "extra_requests": 233,
+    "hunks_with_more": 215,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1596,
+     198,
+     16,
+     1
+    ],
+    "cost_per_pr": 0.01665165945945946
+   },
+   {
+    "start": "no context",
+    "policy": "every level for every hunk",
+    "price": null,
+    "covered": 995,
+    "recall": 0.7011980267794221,
+    "score": 0.7630276564774381,
+    "requests": 7244,
+    "extra_requests": 5433,
+    "hunks_with_more": 1811,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     0,
+     0,
+     0,
+     1811
+    ],
+    "cost_per_pr": 0.10349029729729729
+   },
+   {
+    "start": "function",
+    "policy": "the function level for every hunk, no loop",
+    "price": null,
+    "covered": 753,
+    "recall": 0.5306553911205074,
+    "score": 0.5889374090247452,
+    "requests": 1811,
+    "extra_requests": 0,
+    "hunks_with_more": 0,
+    "starts": [
+     0,
+     1811,
+     0,
+     0
+    ],
+    "depths": [
+     0,
+     1811,
+     0,
+     0
+    ],
+    "cost_per_pr": 0.019960340540540543
+   }
+  ],
+  "start_selector": "untrained 7B",
+  "start_spend": 0.3,
+  "gate": "logistic regression on the hunk's facts and the review's output"
+ },
+ "loop_7b_gate": {
+  "hunks": 1811,
+  "prs": 185,
+  "references": 1419,
+  "levels": [
+   "H01_min",
+   "H02_function",
+   "H03_file",
+   "H04_callees1"
+  ],
+  "gates": [
+   {
+    "from": "H01_min",
+    "to": "H02_function",
+    "adds_a_catch": 215,
+    "auc": [
+     0.518030541469954,
+     0.47727033098940386,
+     0.5553133089332607
+    ],
+    "auc_changed_lines_alone": 0.5806186979075596,
+    "share_above_zero": 0.6223081170623964,
+    "auc_trained_gate": 0.641939150201084,
+    "auc_minus_trained_gate": [
+     -0.12390860873113008,
+     -0.1723812861272468,
+     -0.07375430355506575
+    ],
+    "above_zero_where_it_adds": 0.6511627906976745,
+    "above_zero_elsewhere": 0.618421052631579
+   },
+   {
+    "from": "H02_function",
+    "to": "H03_file",
+    "adds_a_catch": 145,
+    "auc": [
+     0.48314774185536286,
+     0.4233182634884176,
+     0.5409862223714913
+    ],
+    "auc_changed_lines_alone": 0.5816078155400091,
+    "share_above_zero": 0.5057979017117614,
+    "auc_trained_gate": 0.5317506312869975,
+    "auc_minus_trained_gate": [
+     -0.048602889431634655,
+     -0.1477746903786264,
+     0.026137114148507643
+    ],
+    "above_zero_where_it_adds": 0.46206896551724136,
+    "above_zero_elsewhere": 0.5096038415366146
+   },
+   {
+    "from": "H03_file",
+    "to": "H04_callees1",
+    "adds_a_catch": 68,
+    "auc": [
+     0.5974401808916338,
+     0.5450639752062644,
+     0.6484385019993784
+    ],
+    "auc_changed_lines_alone": 0.5767059835982585,
+    "share_above_zero": 0.5422418553285477,
+    "auc_trained_gate": 0.7194323512537545,
+    "auc_minus_trained_gate": [
+     -0.12199217036212073,
+     -0.21975974196065684,
+     -0.041918437359907676
+    ],
+    "above_zero_where_it_adds": 0.6764705882352942,
+    "above_zero_elsewhere": 0.5370051635111877
+   }
+  ],
+  "rows": [
+   {
+    "start": "no context",
+    "policy": "no loop",
+    "price": null,
+    "covered": 742,
+    "recall": 0.5229034531360113,
+    "score": 0.5781659388646289,
+    "requests": 1811,
+    "extra_requests": 0,
+    "hunks_with_more": 0,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "cost_per_pr": 0.013349594594594593
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 2% of hunks up from no context",
+    "price": 2.094028882152891,
+    "covered": 746,
+    "recall": 0.525722339675828,
+    "score": 0.5828238719068414,
+    "requests": 1860,
+    "extra_requests": 49,
+    "hunks_with_more": 37,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1774,
+     29,
+     4,
+     4
+    ],
+    "cost_per_pr": 0.013952767567567565,
+    "equal_cost": {
+     "random_covered_mean": 747.25,
+     "random_covered_p95": 751.0,
+     "random_as_good": 0.764,
+     "random_hunks_with_more": 54.688,
+     "largest_first_covered": 749,
+     "largest_first_hunks_with_more": 11
+    }
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 5% of hunks up from no context",
+    "price": 1.7814905238476302,
+    "covered": 748,
+    "recall": 0.5271317829457365,
+    "score": 0.5839883551673944,
+    "requests": 1928,
+    "extra_requests": 117,
+    "hunks_with_more": 91,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1720,
+     71,
+     14,
+     6
+    ],
+    "cost_per_pr": 0.014727194594594593,
+    "equal_cost": {
+     "random_covered_mean": 754.1,
+     "random_covered_p95": 760.0,
+     "random_as_good": 0.986,
+     "random_hunks_with_more": 125.296,
+     "largest_first_covered": 758,
+     "largest_first_hunks_with_more": 42
+    }
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 10% of hunks up from no context",
+    "price": 1.515879503905228,
+    "covered": 768,
+    "recall": 0.5412262156448203,
+    "score": 0.6029112081513828,
+    "requests": 2056,
+    "extra_requests": 245,
+    "hunks_with_more": 182,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1629,
+     137,
+     27,
+     18
+    ],
+    "cost_per_pr": 0.016379686486486487,
+    "equal_cost": {
+     "random_covered_mean": 768.104,
+     "random_covered_p95": 777.0,
+     "random_as_good": 0.538,
+     "random_hunks_with_more": 275.09,
+     "largest_first_covered": 781,
+     "largest_first_hunks_with_more": 140
+    }
+   },
+   {
+    "start": "no context",
+    "policy": "loop at the price that sends 20% of hunks up from no context",
+    "price": 1.1565353866599277,
+    "covered": 788,
+    "recall": 0.5553206483439042,
+    "score": 0.6157205240174672,
+    "requests": 2358,
+    "extra_requests": 547,
+    "hunks_with_more": 363,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1448,
+     241,
+     60,
+     62
+    ],
+    "cost_per_pr": 0.020580664864864866,
+    "equal_cost": {
+     "random_covered_mean": 802.232,
+     "random_covered_p95": 813.0,
+     "random_as_good": 0.994,
+     "random_hunks_with_more": 655.216,
+     "largest_first_covered": 819,
+     "largest_first_hunks_with_more": 484
+    }
+   },
+   {
+    "start": "no context",
+    "policy": "loop with a gate that knows the answer (hindsight)",
+    "price": null,
+    "covered": 908,
+    "recall": 0.6398872445384073,
+    "score": 0.7045123726346434,
+    "requests": 2044,
+    "extra_requests": 233,
+    "hunks_with_more": 215,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     1596,
+     198,
+     16,
+     1
+    ],
+    "cost_per_pr": 0.01665165945945946
+   },
+   {
+    "start": "no context",
+    "policy": "every level for every hunk",
+    "price": null,
+    "covered": 995,
+    "recall": 0.7011980267794221,
+    "score": 0.7630276564774381,
+    "requests": 7244,
+    "extra_requests": 5433,
+    "hunks_with_more": 1811,
+    "starts": [
+     1811,
+     0,
+     0,
+     0
+    ],
+    "depths": [
+     0,
+     0,
+     0,
+     1811
+    ],
+    "cost_per_pr": 0.10349029729729729
+   },
+   {
+    "start": "function",
+    "policy": "the function level for every hunk, no loop",
+    "price": null,
+    "covered": 753,
+    "recall": 0.5306553911205074,
+    "score": 0.5889374090247452,
+    "requests": 1811,
+    "extra_requests": 0,
+    "hunks_with_more": 0,
+    "starts": [
+     0,
+     1811,
+     0,
+     0
+    ],
+    "depths": [
+     0,
+     1811,
+     0,
+     0
+    ],
+    "cost_per_pr": 0.019960340540540543
+   }
+  ],
+  "start_selector": "",
+  "start_spend": 0.3,
+  "gate": "7B model asked"
+ },
+ "codex": {
+  "C01_codex_hunk": {
+   "requests_per_hunk": 16.265,
+   "input_per_hunk": 348719.803,
+   "output_per_hunk": 2770.484,
+   "tokens_per_hunk": 351490.287,
+   "new_input_per_hunk": 22891.131,
+   "covered": 415,
+   "off_hunk": 2197,
+   "codex_times_this": 1.0,
+   "this_share_of_codex": 1.0,
+   "codex_new_tokens_times_this": 0.0730080345008225
+  },
+  "H01_min": {
+   "requests_per_hunk": 1.0,
+   "input_per_hunk": 957.514,
+   "output_per_hunk": 395.873,
+   "tokens_per_hunk": 1353.387,
+   "new_input_per_hunk": 957.514,
+   "covered": 568,
+   "off_hunk": 25,
+   "codex_times_this": 259.7115880380113,
+   "this_share_of_codex": 0.0038504250332243176,
+   "codex_new_tokens_times_this": 18.96103257974253
+  },
+  "H02_function": {
+   "requests_per_hunk": 1.0,
+   "input_per_hunk": 1546.608,
+   "output_per_hunk": 446.926,
+   "tokens_per_hunk": 1993.534,
+   "new_input_per_hunk": 1546.608,
+   "covered": 578,
+   "off_hunk": 128,
+   "codex_times_this": 176.3151704460521,
+   "this_share_of_codex": 0.0056716617036987995,
+   "codex_new_tokens_times_this": 12.872424046943769
+  },
+  "H03_file": {
+   "requests_per_hunk": 1.0,
+   "input_per_hunk": 2425.204,
+   "output_per_hunk": 512.492,
+   "tokens_per_hunk": 2937.696,
+   "new_input_per_hunk": 2425.204,
+   "covered": 572,
+   "off_hunk": 257,
+   "codex_times_this": 119.64828457403353,
+   "this_share_of_codex": 0.008357829813943052,
+   "codex_new_tokens_times_this": 8.735286088145267
+  },
+  "H04_callees1": {
+   "requests_per_hunk": 1.0,
+   "input_per_hunk": 3601.212,
+   "output_per_hunk": 526.568,
+   "tokens_per_hunk": 4127.78,
+   "new_input_per_hunk": 3601.212,
+   "covered": 569,
+   "off_hunk": 276,
+   "codex_times_this": 85.15237900275693,
+   "this_share_of_codex": 0.011743653104132576,
+   "codex_new_tokens_times_this": 6.216807824060391
+  }
+ }
+}

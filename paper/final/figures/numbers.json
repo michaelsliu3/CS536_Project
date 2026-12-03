@@ -1,19 +1,20 @@
 {
+ "unit": "input plus output tokens, as the server counted them, as a multiple of one review per hunk with no context",
  "fixed": {
   "H01_min": [
    1.0,
    742
   ],
   "H02_function": [
-   1.319256134967881,
+   1.4952020002631925,
    753
   ],
   "H03_file": [
-   1.7307270040261182,
+   2.180496624049723,
    742
   ],
   "H04_callees1": [
-   2.1657200590991907,
+   3.076618988328424,
    755
   ]
  },
@@ -27,47 +28,47 @@
    "largest": null
   },
   {
-   "x": 1.0819544683172189,
+   "x": 1.0840248210796968,
    "covered": 760,
    "share": 0.020430701270016567,
-   "random_mean": 752.838,
-   "random_p95": 758.05,
+   "random_mean": 751.814,
+   "random_p95": 757.0,
    "largest": 756
   },
   {
-   "x": 1.1829691224237069,
+   "x": 1.1924763379796939,
    "covered": 780,
    "share": 0.05024848150193263,
-   "random_mean": 765.882,
-   "random_p95": 774.05,
+   "random_mean": 764.202,
+   "random_p95": 772.05,
    "largest": 776
   },
   {
-   "x": 1.3041866696943047,
+   "x": 1.3176843106886535,
    "covered": 793,
    "share": 0.10049696300386526,
-   "random_mean": 781.148,
-   "random_p95": 791.0,
-   "largest": 791
+   "random_mean": 778.154,
+   "random_p95": 788.0,
+   "largest": 793
   },
   {
-   "x": 1.611095765806934,
+   "x": 1.6568997945073747,
    "covered": 820,
    "share": 0.2004417448923247,
-   "random_mean": 817.912,
-   "random_p95": 828.0,
-   "largest": 827
+   "random_mean": 814.256,
+   "random_p95": 824.05,
+   "largest": 828
   }
  ],
  "budget": {
-  "x": 1.081496556909143,
+  "x": 1.1424082116067904,
   "selector": 759,
   "random_mean": 751.613,
   "random_p95": 765.0,
-  "hindsight": 865
+  "best": 865
  },
- "oracle": {
-  "x": 1.2258508688737169,
+ "known": {
+  "x": 1.2473531942462066,
   "covered": 908
  }
 }
