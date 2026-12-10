@@ -1,0 +1,35 @@
+{
+ "human_accounts": 255,
+ "human_threads": 3151,
+ "ai_tool_accounts": {
+  "Copilot": 998,
+  "coderabbitai[bot]": 871,
+  "chatgpt-codex-connector[bot]": 173,
+  "nexus-check[bot]": 165,
+  "openjiuwen-collaboration-bot[bot]": 144,
+  "cursor[bot]": 133,
+  "greptile-apps[bot]": 78,
+  "cubic-dev-ai[bot]": 71,
+  "qodo-code-review[bot]": 61,
+  "gitar-bot[bot]": 17,
+  "codacy-production[bot]": 17,
+  "devin-ai-integration[bot]": 14,
+  "aikido-pr-checks[bot]": 9,
+  "synadia-claude-reviewer[bot]": 9,
+  "robin-agent[bot]": 8,
+  "sourcery-ai[bot]": 7,
+  "gemini-code-assist[bot]": 7,
+  "superagent-security[bot]": 3,
+  "corridor-security[bot]": 1
+ },
+ "bot_accounts_app": {
+  "github-advanced-security[bot]": 53,
+  "vercel[bot]": 35,
+  "github-code-quality[bot]": 34,
+  "graphify-labs[bot]": 2
+ },
+ "bot_threads_other_accounts": 82,
+ "suspect_human_accounts": 3,
+ "suspect_human_threads": 9,
+ "human_accounts_not_type_user": 1
+}

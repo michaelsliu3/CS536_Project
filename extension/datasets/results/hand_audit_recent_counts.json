@@ -1,0 +1,403 @@
+{
+ "n_threads": 150,
+ "repositories": 50,
+ "prs": 59,
+ "dates": [
+  "2025-09-19",
+  "2026-12-02"
+ ],
+ "languages": {
+  "TypeScript": 30,
+  "Go": 26,
+  "Rust": 21,
+  "Python": 20,
+  "Java": 17,
+  "C++": 12,
+  "JavaScript": 12,
+  "Ruby": 6,
+  "C#": 3,
+  "C": 3
+ },
+ "finding": {
+  "yes": {
+   "n": 129,
+   "of": 150,
+   "pct": 86.0,
+   "ci95": [
+    79.5,
+    90.7
+   ],
+   "repo_bootstrap95": [
+    79.5,
+    91.8
+   ]
+  },
+  "no": {
+   "n": 18,
+   "of": 150,
+   "pct": 12.0,
+   "ci95": [
+    7.7,
+    18.2
+   ]
+  },
+  "unclear": {
+   "n": 3,
+   "of": 150,
+   "pct": 2.0,
+   "ci95": [
+    0.7,
+    5.7
+   ]
+  }
+ },
+ "needs": {
+  "diff_line": {
+   "n": 0,
+   "of": 129,
+   "pct": 0.0,
+   "ci95": [
+    0.0,
+    2.9
+   ]
+  },
+  "hunk": {
+   "n": 54,
+   "of": 129,
+   "pct": 41.9,
+   "ci95": [
+    33.7,
+    50.5
+   ]
+  },
+  "function": {
+   "n": 1,
+   "of": 129,
+   "pct": 0.8,
+   "ci95": [
+    0.1,
+    4.3
+   ]
+  },
+  "file": {
+   "n": 7,
+   "of": 129,
+   "pct": 5.4,
+   "ci95": [
+    2.7,
+    10.8
+   ]
+  },
+  "repo": {
+   "n": 44,
+   "of": 129,
+   "pct": 34.1,
+   "ci95": [
+    26.5,
+    42.6
+   ]
+  },
+  "outside": {
+   "n": 21,
+   "of": 129,
+   "pct": 16.3,
+   "ci95": [
+    10.9,
+    23.6
+   ]
+  },
+  "history": {
+   "n": 2,
+   "of": 129,
+   "pct": 1.6,
+   "ci95": [
+    0.4,
+    5.5
+   ]
+  }
+ },
+ "needs_beyond_hunk": {
+  "n": 75,
+  "of": 129,
+  "pct": 58.1,
+  "ci95": [
+   49.5,
+   66.3
+  ],
+  "repo_bootstrap95": [
+   46.9,
+   68.9
+  ]
+ },
+ "levels_help": {
+  "yes": {
+   "n": 8,
+   "of": 129,
+   "pct": 6.2,
+   "ci95": [
+    3.2,
+    11.8
+   ]
+  },
+  "partly": {
+   "n": 7,
+   "of": 129,
+   "pct": 5.4,
+   "ci95": [
+    2.7,
+    10.8
+   ]
+  },
+  "no": {
+   "n": 114,
+   "of": 129,
+   "pct": 88.4,
+   "ci95": [
+    81.7,
+    92.8
+   ]
+  }
+ },
+ "levels_help_yes_or_partly": {
+  "n": 15,
+  "of": 129,
+  "pct": 11.6,
+  "ci95": [
+   7.2,
+   18.3
+  ],
+  "repo_bootstrap95": [
+   5.6,
+   18.3
+  ]
+ },
+ "levels_help_per_thread": {
+  "yes_or_partly": {
+   "n": 15,
+   "of": 150,
+   "pct": 10.0,
+   "ci95": [
+    6.2,
+    15.8
+   ]
+  },
+  "yes": {
+   "n": 8,
+   "of": 150,
+   "pct": 5.3,
+   "ci95": [
+    2.7,
+    10.2
+   ]
+  }
+ },
+ "kinds_of_findings": {
+  "defect": 38,
+  "maintainability/readability": 32,
+  "docs/comment text": 23,
+  "style/nit": 22,
+  "performance": 6,
+  "test request": 4,
+  "other": 2,
+  "security": 2
+ },
+ "kinds_of_non_findings": {
+  "other": 13,
+  "question/clarification": 3,
+  "maintainability/readability": 2
+ },
+ "ran_code_findings": {
+  "n": 10,
+  "of": 129,
+  "pct": 7.8,
+  "ci95": [
+   4.3,
+   13.7
+  ]
+ },
+ "ai_related": {
+  "yes": {
+   "n": 18,
+   "of": 150,
+   "pct": 12.0,
+   "ci95": [
+    7.7,
+    18.2
+   ],
+   "repo_bootstrap95": [
+    4.0,
+    20.8
+   ]
+  },
+  "unclear": {
+   "n": 4,
+   "of": 150,
+   "pct": 2.7,
+   "ci95": [
+    1.0,
+    6.7
+   ]
+  },
+  "no": {
+   "n": 128,
+   "of": 150,
+   "pct": 85.3,
+   "ci95": [
+    78.8,
+    90.1
+   ]
+  }
+ },
+ "ai_related_breakdown": {
+  "agent_output_from_a_person_account": 10,
+  "repeats_or_overlaps_an_ai_tool_comment_on_the_pr": 5,
+  "about_ai_as_a_subject": 3
+ },
+ "filter_human_side": {
+  "called_person_but_tool_output": {
+   "n": 10,
+   "of": 150,
+   "pct": 6.7,
+   "ci95": [
+    3.7,
+    11.8
+   ],
+   "repo_bootstrap95": [
+    0.0,
+    14.5
+   ]
+  },
+  "unclear": {
+   "n": 4,
+   "of": 150,
+   "pct": 2.7,
+   "ci95": [
+    1.0,
+    6.7
+   ]
+  },
+  "repos_with_such_threads": 3,
+  "prs_with_such_threads": 4
+ },
+ "filter_tool_side": {
+  "n": 30,
+  "really_tool_or_bot": {
+   "n": 30,
+   "of": 30,
+   "pct": 100.0,
+   "ci95": [
+    88.6,
+    100.0
+   ]
+  },
+  "roles": {
+   "ai_tool": 27,
+   "bot": 3
+  },
+  "ai_reviewer_labelled_bot": 2
+ },
+ "findings_by_pr_ai_tool": {
+  "pr_with_ai_tool": {
+   "n": 30,
+   "of": 34,
+   "pct": 88.2,
+   "ci95": [
+    73.4,
+    95.3
+   ]
+  },
+  "pr_without": {
+   "n": 99,
+   "of": 116,
+   "pct": 85.3,
+   "ci95": [
+    77.8,
+    90.6
+   ]
+  }
+ },
+ "frame": {
+  "census_files": 181,
+  "repos_with_heavy_prs": 81,
+  "heavy_prs": 3163,
+  "prs_read": 96,
+  "repos_read": 81,
+  "calls": 195,
+  "top_threads_by_role_in_prs_read": {
+   "person": {
+    "n": 484,
+    "of": 935,
+    "pct": 51.8,
+    "ci95": [
+     48.6,
+     55.0
+    ]
+   },
+   "pr_author": {
+    "n": 31,
+    "of": 935,
+    "pct": 3.3,
+    "ci95": [
+     2.3,
+     4.7
+    ]
+   },
+   "ai_tool": {
+    "n": 377,
+    "of": 935,
+    "pct": 40.3,
+    "ci95": [
+     37.2,
+     43.5
+    ]
+   },
+   "bot": {
+    "n": 43,
+    "of": 935,
+    "pct": 4.6,
+    "ci95": [
+     3.4,
+     6.1
+    ]
+   }
+  },
+  "prs_by_person_threads": {
+   "none": {
+    "n": 37,
+    "of": 96,
+    "pct": 38.5,
+    "ci95": [
+     29.4,
+     48.5
+    ]
+   },
+   "1_to_3": {
+    "n": 9,
+    "of": 96,
+    "pct": 9.4,
+    "ci95": [
+     5.0,
+     16.9
+    ]
+   },
+   "4_or_more": {
+    "n": 50,
+    "of": 96,
+    "pct": 52.1,
+    "ci95": [
+     42.2,
+     61.8
+    ]
+   },
+   "with_any_ai_tool_thread": {
+    "n": 42,
+    "of": 96,
+    "pct": 43.8,
+    "ci95": [
+     34.3,
+     53.7
+    ]
+   }
+  }
+ }
+}

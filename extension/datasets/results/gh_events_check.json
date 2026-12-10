@@ -1,0 +1,44 @@
+{
+ "checked_on": "2026-12-09",
+ "source": "GET https://api.github.com/events (3 pages, 298 public events)",
+ "review_comment_events": 25,
+ "comment_fields": [
+  "_links",
+  "body",
+  "commit_id",
+  "created_at",
+  "diff_hunk",
+  "html_url",
+  "id",
+  "in_reply_to_id",
+  "node_id",
+  "original_commit_id",
+  "original_position",
+  "path",
+  "position",
+  "pull_request_review_id",
+  "pull_request_url",
+  "reactions",
+  "subject_type",
+  "updated_at",
+  "url",
+  "user"
+ ],
+ "pull_request_fields": [
+  "base",
+  "head",
+  "id",
+  "number",
+  "url"
+ ],
+ "replies": 12,
+ "by_bot_accounts": 15,
+ "missing_since_2025_10": [
+  "author_association",
+  "line",
+  "original_line",
+  "side",
+  "start_line",
+  "original_start_line"
+ ]
+}

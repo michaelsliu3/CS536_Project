@@ -1,0 +1,1098 @@
+{
+ "OpenStack (OpenDev)": {
+  "base": "https://review.opendev.org",
+  "merged_2024": 26753,
+  "merged_2025": 25537,
+  "sample": [
+   {
+    "project": "openstack/requirements",
+    "number": 958435,
+    "human_threads": 3,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/releases",
+    "number": 954482,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 1,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/sunbeam-charms",
+    "number": 958833,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/requirements",
+    "number": 958744,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "starlingx/update",
+    "number": 958121,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/openstack-helm",
+    "number": 955902,
+    "human_threads": 42,
+    "bot_threads": 0,
+    "owner_threads": 13,
+    "patch_sets_with_human_threads": 7
+   },
+   {
+    "project": "starlingx/tools",
+    "number": 958389,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/nova",
+    "number": 951624,
+    "human_threads": 3,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "zuul/zuul",
+    "number": 957175,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "openstack/charm-hacluster",
+    "number": 958314,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "openstack/charm-neutron-api-plugin-ovn",
+    "number": 933380,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "starlingx/openstack-armada-app",
+    "number": 958514,
+    "human_threads": 10,
+    "bot_threads": 0,
+    "owner_threads": 1,
+    "patch_sets_with_human_threads": 3
+   },
+   {
+    "project": "openstack/requirements",
+    "number": 958442,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/ironic",
+    "number": 958525,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/loci",
+    "number": 958495,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "openstack/swift",
+    "number": 958905,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 2,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "openstack/openstack-ansible",
+    "number": 951449,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "volvocars/powertrain-build",
+    "number": 958633,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "openstack/puppet-openstack-integration",
+    "number": 958338,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "openstack/sunbeam-charms",
+    "number": 958606,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/nova",
+    "number": 956216,
+    "human_threads": 6,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 2
+   },
+   {
+    "project": "openstack/releases",
+    "number": 958409,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 1,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "openstack/requirements",
+    "number": 958445,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "starlingx/config",
+    "number": 958003,
+    "human_threads": 3,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "openstack/releases",
+    "number": 958405,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   }
+  ],
+  "sample_summary": {
+   "changes": 25,
+   "human_threads_per_change": 3.12,
+   "changes_with_any_human_thread": 17,
+   "changes_with_4plus_human_threads": 3,
+   "bot_threads_per_change": 0.0,
+   "owner_threads_per_change": 0.72,
+   "projects_in_sample": 18
+  }
+ },
+ "Qt": {
+  "base": "https://codereview.qt-project.org",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "Android (AOSP)": {
+  "base": "https://android-review.googlesource.com",
+  "merged_one_week_2025_06": 976,
+  "merged_per_year_estimate": 50752,
+  "sample": [
+   {
+    "project": "kernel/build",
+    "number": 3748670,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/tools/deviceinfra/prebuilts",
+    "number": 3751268,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3750261,
+    "human_threads": 2,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 2
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3751409,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "platform/prebuilts/clang/host/linux-x86",
+    "number": 3750192,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "kernel/common",
+    "number": 3751627,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/prebuilts/androidx/internal",
+    "number": 3750270,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "kernel/common",
+    "number": 3745290,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3743652,
+    "human_threads": 5,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 4
+   },
+   {
+    "project": "kernel/common",
+    "number": 3751128,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "kernel/common",
+    "number": 3750690,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "platform/external/rust/android-crates-io",
+    "number": 3751733,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3742391,
+    "human_threads": 2,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3745599,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/build",
+    "number": 3749113,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3752387,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/prebuilts/androidx/internal",
+    "number": 3751889,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/tools/tradefederation/prebuilts",
+    "number": 3750827,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3744771,
+    "human_threads": 2,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "platform/external/webview_support_interfaces",
+    "number": 3751012,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "kernel/common",
+    "number": 3747154,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/tools/metalava",
+    "number": 3751027,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 1,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "toolchain/llvm_android",
+    "number": 3750399,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/frameworks/support",
+    "number": 3746751,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "platform/prebuilts/androidx/internal",
+    "number": 3750293,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   }
+  ],
+  "sample_summary": {
+   "changes": 25,
+   "human_threads_per_change": 0.56,
+   "changes_with_any_human_thread": 7,
+   "changes_with_4plus_human_threads": 1,
+   "bot_threads_per_change": 0.0,
+   "owner_threads_per_change": 0.04,
+   "projects_in_sample": 12
+  }
+ },
+ "Chromium": {
+  "base": "https://chromium-review.googlesource.com",
+  "merged_one_week_2025_06": 8957,
+  "merged_per_year_estimate": 465764,
+  "sample": [
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6902295,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6903933,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromium/src",
+    "number": 6904385,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6902291,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6903831,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6904341,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "copybot",
+    "number": 6903622,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromium/src",
+    "number": 6903924,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/third_party/coreboot",
+    "number": 6903865,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6902283,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6904166,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "vulkan-deps",
+    "number": 6903796,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromium/src",
+    "number": 6903883,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6903832,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6902049,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6903395,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6904609,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromium/src",
+    "number": 6902083,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/third_party/coreboot",
+    "number": 6902750,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6904164,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/third_party/kernel",
+    "number": 6904138,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6903930,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6902281,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "chromiumos/overlays/chromiumos-overlay",
+    "number": 6903825,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "infra/infra_superproject",
+    "number": 6903792,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   }
+  ],
+  "sample_summary": {
+   "changes": 25,
+   "human_threads_per_change": 0.0,
+   "changes_with_any_human_thread": 0,
+   "changes_with_4plus_human_threads": 0,
+   "bot_threads_per_change": 0.0,
+   "owner_threads_per_change": 0.0,
+   "projects_in_sample": 7
+  },
+  "human_owned_week": {
+   "merged_week": 8957,
+   "human_owned": 3200,
+   "sample": 30,
+   "human_threads_per_change": 2.43,
+   "with_any": 16,
+   "with_4plus": 6
+  }
+ },
+ "Wikimedia": {
+  "base": "https://gerrit.wikimedia.org/r",
+  "error": "HTTPError: HTTP Error 429: Too many requests. Please respect our robot policy https://w.wiki/4wJS (cd82251)"
+ },
+ "LibreOffice": {
+  "base": "https://gerrit.libreoffice.org",
+  "merged_2024": 15681,
+  "merged_2025": 14913,
+  "sample": [
+   {
+    "project": "core",
+    "number": 190065,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "help",
+    "number": 190252,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190204,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190017,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190145,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190275,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190029,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 2,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190149,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190023,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190213,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 189366,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "core",
+    "number": 190335,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 189734,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190150,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190041,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190411,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190424,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 189421,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190004,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190121,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190157,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "help",
+    "number": 190247,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "help",
+    "number": 190189,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190085,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "core",
+    "number": 190130,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   }
+  ],
+  "sample_summary": {
+   "changes": 25,
+   "human_threads_per_change": 0.04,
+   "changes_with_any_human_thread": 1,
+   "changes_with_4plus_human_threads": 0,
+   "bot_threads_per_change": 0.0,
+   "owner_threads_per_change": 0.08,
+   "projects_in_sample": 2
+  }
+ },
+ "GerritHub": {
+  "base": "https://review.gerrithub.io",
+  "merged_one_week_2025_06": 90,
+  "merged_per_year_estimate": 4680,
+  "sample": [
+   {
+    "project": "cue-lang/cue",
+    "number": 1220546,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "touchHLE/touchHLE",
+    "number": 1220412,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "davidsaOpenu/simulator",
+    "number": 1221120,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 1,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "davidsaOpenu/simulator",
+    "number": 1200080,
+    "human_threads": 22,
+    "bot_threads": 0,
+    "owner_threads": 11,
+    "patch_sets_with_human_threads": 12
+   },
+   {
+    "project": "eclipse-jgit/jgit",
+    "number": 1219704,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "eclipse-jgit/jgit",
+    "number": 1220565,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "cue-lang/cuelang.org",
+    "number": 1219782,
+    "human_threads": 2,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "eclipse-jgit/jgit",
+    "number": 1219710,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "touchHLE/touchHLE",
+    "number": 1219454,
+    "human_threads": 4,
+    "bot_threads": 0,
+    "owner_threads": 1,
+    "patch_sets_with_human_threads": 3
+   },
+   {
+    "project": "maxmosk/maxpkgs",
+    "number": 1218226,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1220114,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1220800,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1220007,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "eclipse-egit/egit",
+    "number": 1219705,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1219466,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "eclipse-jgit/jgit",
+    "number": 1221454,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1221479,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1219978,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "eclipse-egit/egit",
+    "number": 1219373,
+    "human_threads": 0,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 0
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1220315,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "cue-lang/cuelang.org",
+    "number": 1219925,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1220058,
+    "human_threads": 2,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1220029,
+    "human_threads": 4,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "cue-lang/cuelang.org",
+    "number": 1219783,
+    "human_threads": 1,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   },
+   {
+    "project": "cue-lang/cue",
+    "number": 1220379,
+    "human_threads": 2,
+    "bot_threads": 0,
+    "owner_threads": 0,
+    "patch_sets_with_human_threads": 1
+   }
+  ],
+  "sample_summary": {
+   "changes": 25,
+   "human_threads_per_change": 1.64,
+   "changes_with_any_human_thread": 11,
+   "changes_with_4plus_human_threads": 3,
+   "bot_threads_per_change": 0.0,
+   "owner_threads_per_change": 0.52,
+   "projects_in_sample": 7
+  }
+ }
+}
