@@ -1,0 +1,594 @@
+{
+ "ContextCRBench": {
+  "n": 150,
+  "finding": {
+   "yes": {
+    "n": 86,
+    "pct": 57.3,
+    "ci95": [
+     49.3,
+     65.0
+    ]
+   },
+   "no": {
+    "n": 55,
+    "pct": 36.7,
+    "ci95": [
+     29.4,
+     44.6
+    ]
+   },
+   "unclear": {
+    "n": 9,
+    "pct": 6.0,
+    "ci95": [
+     3.2,
+     11.0
+    ]
+   }
+  },
+  "findings": 86,
+  "needs": {
+   "diff_line": {
+    "n": 11,
+    "pct": 12.8,
+    "ci95": [
+     7.3,
+     21.5
+    ]
+   },
+   "hunk": {
+    "n": 37,
+    "pct": 43.0,
+    "ci95": [
+     33.1,
+     53.6
+    ]
+   },
+   "function": {
+    "n": 2,
+    "pct": 2.3,
+    "ci95": [
+     0.6,
+     8.1
+    ]
+   },
+   "file": {
+    "n": 10,
+    "pct": 11.6,
+    "ci95": [
+     6.4,
+     20.1
+    ]
+   },
+   "repo": {
+    "n": 20,
+    "pct": 23.3,
+    "ci95": [
+     15.6,
+     33.2
+    ]
+   },
+   "outside": {
+    "n": 6,
+    "pct": 7.0,
+    "ci95": [
+     3.2,
+     14.4
+    ]
+   },
+   "history": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     4.3
+    ]
+   }
+  },
+  "needs_beyond_hunk": {
+   "n": 38,
+   "pct": 44.2,
+   "ci95": [
+    34.2,
+    54.7
+   ]
+  },
+  "levels_help": {
+   "yes": {
+    "n": 13,
+    "pct": 15.1,
+    "ci95": [
+     9.1,
+     24.2
+    ]
+   },
+   "partly": {
+    "n": 6,
+    "pct": 7.0,
+    "ci95": [
+     3.2,
+     14.4
+    ]
+   },
+   "no": {
+    "n": 67,
+    "pct": 77.9,
+    "ci95": [
+     68.1,
+     85.4
+    ]
+   }
+  },
+  "kinds_of_findings": {
+   "defect": 32,
+   "style/nit": 20,
+   "maintainability/readability": 14,
+   "docs/comment text": 7,
+   "other": 5,
+   "test request": 5,
+   "performance": 2,
+   "security": 1
+  },
+  "kinds_of_non_findings": {
+   "other": 23,
+   "question/clarification": 17,
+   "defect": 7,
+   "maintainability/readability": 5,
+   "style/nit": 2,
+   "performance": 1
+  }
+ },
+ "AACR all": {
+  "n": 50,
+  "finding": {
+   "yes": {
+    "n": 43,
+    "pct": 86.0,
+    "ci95": [
+     73.8,
+     93.0
+    ]
+   },
+   "no": {
+    "n": 2,
+    "pct": 4.0,
+    "ci95": [
+     1.1,
+     13.5
+    ]
+   },
+   "unclear": {
+    "n": 5,
+    "pct": 10.0,
+    "ci95": [
+     4.3,
+     21.4
+    ]
+   }
+  },
+  "findings": 43,
+  "needs": {
+   "diff_line": {
+    "n": 3,
+    "pct": 7.0,
+    "ci95": [
+     2.4,
+     18.6
+    ]
+   },
+   "hunk": {
+    "n": 25,
+    "pct": 58.1,
+    "ci95": [
+     43.3,
+     71.6
+    ]
+   },
+   "function": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     8.2
+    ]
+   },
+   "file": {
+    "n": 4,
+    "pct": 9.3,
+    "ci95": [
+     3.7,
+     21.6
+    ]
+   },
+   "repo": {
+    "n": 11,
+    "pct": 25.6,
+    "ci95": [
+     14.9,
+     40.2
+    ]
+   },
+   "outside": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     8.2
+    ]
+   },
+   "history": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     8.2
+    ]
+   }
+  },
+  "needs_beyond_hunk": {
+   "n": 15,
+   "pct": 34.9,
+   "ci95": [
+    22.4,
+    49.8
+   ]
+  },
+  "levels_help": {
+   "yes": {
+    "n": 4,
+    "pct": 9.3,
+    "ci95": [
+     3.7,
+     21.6
+    ]
+   },
+   "partly": {
+    "n": 3,
+    "pct": 7.0,
+    "ci95": [
+     2.4,
+     18.6
+    ]
+   },
+   "no": {
+    "n": 36,
+    "pct": 83.7,
+    "ci95": [
+     70.0,
+     91.9
+    ]
+   }
+  },
+  "kinds_of_findings": {
+   "defect": 17,
+   "maintainability/readability": 14,
+   "performance": 3,
+   "style/nit": 3,
+   "docs/comment text": 3,
+   "security": 2,
+   "test request": 1
+  },
+  "kinds_of_non_findings": {
+   "defect": 1,
+   "style/nit": 1
+  }
+ },
+ "AACR human": {
+  "n": 25,
+  "finding": {
+   "yes": {
+    "n": 23,
+    "pct": 92.0,
+    "ci95": [
+     75.0,
+     97.8
+    ]
+   },
+   "no": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     13.3
+    ]
+   },
+   "unclear": {
+    "n": 2,
+    "pct": 8.0,
+    "ci95": [
+     2.2,
+     25.0
+    ]
+   }
+  },
+  "findings": 23,
+  "needs": {
+   "diff_line": {
+    "n": 1,
+    "pct": 4.3,
+    "ci95": [
+     0.8,
+     21.0
+    ]
+   },
+   "hunk": {
+    "n": 13,
+    "pct": 56.5,
+    "ci95": [
+     36.8,
+     74.4
+    ]
+   },
+   "function": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     14.3
+    ]
+   },
+   "file": {
+    "n": 3,
+    "pct": 13.0,
+    "ci95": [
+     4.5,
+     32.1
+    ]
+   },
+   "repo": {
+    "n": 6,
+    "pct": 26.1,
+    "ci95": [
+     12.5,
+     46.5
+    ]
+   },
+   "outside": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     14.3
+    ]
+   },
+   "history": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     14.3
+    ]
+   }
+  },
+  "needs_beyond_hunk": {
+   "n": 9,
+   "pct": 39.1,
+   "ci95": [
+    22.2,
+    59.2
+   ]
+  },
+  "levels_help": {
+   "yes": {
+    "n": 3,
+    "pct": 13.0,
+    "ci95": [
+     4.5,
+     32.1
+    ]
+   },
+   "partly": {
+    "n": 1,
+    "pct": 4.3,
+    "ci95": [
+     0.8,
+     21.0
+    ]
+   },
+   "no": {
+    "n": 19,
+    "pct": 82.6,
+    "ci95": [
+     62.9,
+     93.0
+    ]
+   }
+  },
+  "kinds_of_findings": {
+   "maintainability/readability": 10,
+   "defect": 8,
+   "performance": 2,
+   "style/nit": 2,
+   "security": 1
+  },
+  "kinds_of_non_findings": {}
+ },
+ "AACR AI": {
+  "n": 25,
+  "finding": {
+   "yes": {
+    "n": 20,
+    "pct": 80.0,
+    "ci95": [
+     60.9,
+     91.1
+    ]
+   },
+   "no": {
+    "n": 2,
+    "pct": 8.0,
+    "ci95": [
+     2.2,
+     25.0
+    ]
+   },
+   "unclear": {
+    "n": 3,
+    "pct": 12.0,
+    "ci95": [
+     4.2,
+     30.0
+    ]
+   }
+  },
+  "findings": 20,
+  "needs": {
+   "diff_line": {
+    "n": 2,
+    "pct": 10.0,
+    "ci95": [
+     2.8,
+     30.1
+    ]
+   },
+   "hunk": {
+    "n": 12,
+    "pct": 60.0,
+    "ci95": [
+     38.7,
+     78.1
+    ]
+   },
+   "function": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     16.1
+    ]
+   },
+   "file": {
+    "n": 1,
+    "pct": 5.0,
+    "ci95": [
+     0.9,
+     23.6
+    ]
+   },
+   "repo": {
+    "n": 5,
+    "pct": 25.0,
+    "ci95": [
+     11.2,
+     46.9
+    ]
+   },
+   "outside": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     16.1
+    ]
+   },
+   "history": {
+    "n": 0,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     16.1
+    ]
+   }
+  },
+  "needs_beyond_hunk": {
+   "n": 6,
+   "pct": 30.0,
+   "ci95": [
+    14.5,
+    51.9
+   ]
+  },
+  "levels_help": {
+   "yes": {
+    "n": 1,
+    "pct": 5.0,
+    "ci95": [
+     0.9,
+     23.6
+    ]
+   },
+   "partly": {
+    "n": 2,
+    "pct": 10.0,
+    "ci95": [
+     2.8,
+     30.1
+    ]
+   },
+   "no": {
+    "n": 17,
+    "pct": 85.0,
+    "ci95": [
+     64.0,
+     94.8
+    ]
+   }
+  },
+  "kinds_of_findings": {
+   "defect": 9,
+   "maintainability/readability": 4,
+   "docs/comment text": 3,
+   "style/nit": 1,
+   "test request": 1,
+   "security": 1,
+   "performance": 1
+  },
+  "kinds_of_non_findings": {
+   "defect": 1,
+   "style/nit": 1
+  }
+ },
+ "checks": {
+  "heuristic_noise_flagged": 5,
+  "of_which_not_findings": 2,
+  "non_findings_caught_by_heuristic": "2 of 55",
+  "question_mark": {
+   "with": {
+    "no": 31,
+    "yes": 42,
+    "unclear": 8
+   },
+   "without": {
+    "yes": 44,
+    "no": 24,
+    "unclear": 1
+   }
+  },
+  "named_code_vs_needs (findings)": {
+   "no code -> hunk": 20,
+   "beyond -> repo": 8,
+   "beyond -> hunk": 7,
+   "hunk -> repo": 6,
+   "no code -> repo": 5,
+   "hunk -> hunk": 5,
+   "no code -> file": 5,
+   "no code -> diff_line": 4,
+   "line -> diff_line": 4,
+   "line -> hunk": 4,
+   "no code -> outside": 4,
+   "hunk -> file": 3,
+   "file -> file": 2,
+   "beyond -> diff_line": 2,
+   "hunk -> outside": 1,
+   "scope -> function": 1,
+   "file -> hunk": 1,
+   "hunk -> function": 1,
+   "beyond -> outside": 1,
+   "hunk -> diff_line": 1,
+   "line -> repo": 1
+  },
+  "by_language_findings": {
+   "c": "10/15",
+   "c_sharp": "7/15",
+   "cpp": "13/15",
+   "go": "6/15",
+   "java": "8/15",
+   "javascript": "7/15",
+   "python": "12/15",
+   "ruby": "7/15",
+   "rust": "7/15",
+   "typescript": "9/15"
+  }
+ }
+}

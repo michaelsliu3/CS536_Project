@@ -1,0 +1,70 @@
+{
+ "aacr": {
+  "references": 1419,
+  "placed": 1383,
+  "where": {
+   "beyond": 471,
+   "no code": 253,
+   "hunk": 564,
+   "file": 57,
+   "function": 38
+  },
+  "by_group": {
+   "human=False": {
+    "beyond": 377,
+    "no code": 190,
+    "hunk": 378,
+    "file": 46,
+    "function": 35
+   },
+   "human=True": {
+    "hunk": 186,
+    "beyond": 94,
+    "no code": 63,
+    "function": 3,
+    "file": 11
+   },
+   "label=Diff Level": {
+    "no code": 165,
+    "hunk": 289,
+    "beyond": 216,
+    "function": 15,
+    "file": 23
+   },
+   "label=File Level": {
+    "beyond": 151,
+    "hunk": 199,
+    "file": 24,
+    "no code": 72,
+    "function": 17
+   },
+   "label=Repo Level": {
+    "beyond": 104,
+    "hunk": 76,
+    "file": 10,
+    "no code": 16,
+    "function": 6
+   }
+  }
+ },
+ "ccrb_pilot": {
+  "references": 54,
+  "placed": 54,
+  "where": {
+   "no code": 30,
+   "function": 2,
+   "beyond": 11,
+   "hunk": 10,
+   "file": 1
+  },
+  "by_group": {
+   "human=True": {
+    "no code": 30,
+    "function": 2,
+    "beyond": 11,
+    "hunk": 10,
+    "file": 1
+   }
+  }
+ }
+}

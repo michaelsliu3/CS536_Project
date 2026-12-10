@@ -1,0 +1,68 @@
+{
+ "random_120": {
+  "prs": 120,
+  "threads": 257,
+  "usable": 180,
+  "not found": 0,
+  "bot": 1,
+  "PR author": 27,
+  "commit gone": 49,
+  "usable_pct": 70.0,
+  "prs_within_size_limit": 112,
+  "all": {
+   "threads_per_pr": 2.14,
+   "kept_one_commit_per_pr": 1.3,
+   "kept_one_commit_median": 1.0,
+   "kept_per_commit_per_pr": 1.5,
+   "entries_per_pr_if_one_per_commit": 0.93,
+   "prs_with_0_kept": 29,
+   "prs_with_4plus_kept": 9,
+   "github_threads_on_chosen_per_pr": 1.92,
+   "github_threads_all_per_pr": 5.01
+  },
+  "within_size_limit": {
+   "threads_per_pr": 2.04,
+   "kept_one_commit_per_pr": 1.3,
+   "kept_one_commit_median": 1.0,
+   "kept_per_commit_per_pr": 1.49,
+   "entries_per_pr_if_one_per_commit": 0.94,
+   "prs_with_0_kept": 25,
+   "prs_with_4plus_kept": 8,
+   "github_threads_on_chosen_per_pr": 1.9,
+   "github_threads_all_per_pr": 4.89
+  }
+ },
+ "heavy_4plus": {
+  "prs": 120,
+  "threads": 758,
+  "usable": 545,
+  "not found": 0,
+  "bot": 4,
+  "PR author": 110,
+  "commit gone": 99,
+  "usable_pct": 71.9,
+  "prs_within_size_limit": 99,
+  "all": {
+   "threads_per_pr": 6.32,
+   "kept_one_commit_per_pr": 3.42,
+   "kept_one_commit_median": 3.0,
+   "kept_per_commit_per_pr": 4.54,
+   "entries_per_pr_if_one_per_commit": 1.62,
+   "prs_with_0_kept": 21,
+   "prs_with_4plus_kept": 45,
+   "github_threads_on_chosen_per_pr": 5.78,
+   "github_threads_all_per_pr": 15.22
+  },
+  "within_size_limit": {
+   "threads_per_pr": 6.16,
+   "kept_one_commit_per_pr": 3.37,
+   "kept_one_commit_median": 3,
+   "kept_per_commit_per_pr": 4.3,
+   "entries_per_pr_if_one_per_commit": 1.52,
+   "prs_with_0_kept": 19,
+   "prs_with_4plus_kept": 36,
+   "github_threads_on_chosen_per_pr": 5.36,
+   "github_threads_all_per_pr": 14.31
+  }
+ }
+}

@@ -1,0 +1,4 @@
+# Large derived data stays out of git; code, notes and small results are tracked.
+data/
+*.log
+__pycache__/
