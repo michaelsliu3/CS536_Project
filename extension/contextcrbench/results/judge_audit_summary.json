@@ -1,0 +1,434 @@
+{
+ "ccrb_pilot": {
+  "covered_units": 60,
+  "covered_verdicts": {
+   "right": 43,
+   "unclear": 11,
+   "wrong": 6
+  },
+  "precision_excluding_unclear": {
+   "k": 43,
+   "n": 49,
+   "pct": 87.8,
+   "ci95": [
+    75.8,
+    94.3
+   ]
+  },
+  "precision_unclear_as_wrong": {
+   "k": 43,
+   "n": 60,
+   "pct": 71.7,
+   "ci95": [
+    59.2,
+    81.5
+   ]
+  },
+  "precision_unclear_as_right": {
+   "k": 54,
+   "n": 60,
+   "pct": 90.0,
+   "ci95": [
+    79.9,
+    95.3
+   ]
+  },
+  "not_covered_top1": {
+   "units": 145,
+   "verdicts": {
+    "right": 130,
+    "unclear": 11,
+    "miss": 4
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 4,
+    "n": 145,
+    "pct": 2.8,
+    "ci95": [
+     1.1,
+     6.9
+    ]
+   },
+   "miss_rate_unclear_as_miss": {
+    "k": 15,
+    "n": 145,
+    "pct": 10.3,
+    "ci95": [
+     6.4,
+     16.4
+    ]
+   }
+  },
+  "not_covered_top2": {
+   "units": 145,
+   "verdicts": {
+    "right": 126,
+    "unclear": 15,
+    "miss": 4
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 4,
+    "n": 145,
+    "pct": 2.8,
+    "ci95": [
+     1.1,
+     6.9
+    ]
+   },
+   "miss_rate_unclear_as_miss": {
+    "k": 19,
+    "n": 145,
+    "pct": 13.1,
+    "ci95": [
+     8.6,
+     19.6
+    ]
+   }
+  },
+  "by_human": {
+   "covered": {
+    "right": 43,
+    "unclear": 11,
+    "wrong": 6
+   },
+   "precision_excluding_unclear": {
+    "k": 43,
+    "n": 49,
+    "pct": 87.8,
+    "ci95": [
+     75.8,
+     94.3
+    ]
+   },
+   "not_covered": {
+    "right": 126,
+    "unclear": 15,
+    "miss": 4
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 4,
+    "n": 145,
+    "pct": 2.8,
+    "ci95": [
+     1.1,
+     6.9
+    ]
+   }
+  },
+  "by_ai": {
+   "covered": {},
+   "precision_excluding_unclear": {
+    "k": 0,
+    "n": 0,
+    "pct": null,
+    "ci95": [
+     NaN,
+     NaN
+    ]
+   },
+   "not_covered": {},
+   "miss_rate_unclear_as_right": {
+    "k": 0,
+    "n": 0,
+    "pct": null,
+    "ci95": [
+     NaN,
+     NaN
+    ]
+   }
+  },
+  "by_no_context_level": {
+   "covered": {
+    "right": 7,
+    "unclear": 5,
+    "wrong": 1
+   },
+   "precision_excluding_unclear": {
+    "k": 7,
+    "n": 8,
+    "pct": 87.5,
+    "ci95": [
+     52.9,
+     97.8
+    ]
+   },
+   "not_covered": {
+    "right": 36,
+    "unclear": 4,
+    "miss": 1
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 1,
+    "n": 41,
+    "pct": 2.4,
+    "ci95": [
+     0.4,
+     12.6
+    ]
+   }
+  },
+  "by_wider_levels": {
+   "covered": {
+    "right": 36,
+    "unclear": 6,
+    "wrong": 5
+   },
+   "precision_excluding_unclear": {
+    "k": 36,
+    "n": 41,
+    "pct": 87.8,
+    "ci95": [
+     74.5,
+     94.7
+    ]
+   },
+   "not_covered": {
+    "right": 91,
+    "unclear": 11,
+    "miss": 3
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 3,
+    "n": 105,
+    "pct": 2.9,
+    "ci95": [
+     1.0,
+     8.1
+    ]
+   }
+  }
+ },
+ "aacr": {
+  "covered_units": 60,
+  "covered_verdicts": {
+   "right": 44,
+   "unclear": 11,
+   "wrong": 5
+  },
+  "precision_excluding_unclear": {
+   "k": 44,
+   "n": 49,
+   "pct": 89.8,
+   "ci95": [
+    78.2,
+    95.6
+   ]
+  },
+  "precision_unclear_as_wrong": {
+   "k": 44,
+   "n": 60,
+   "pct": 73.3,
+   "ci95": [
+    61.0,
+    82.9
+   ]
+  },
+  "precision_unclear_as_right": {
+   "k": 55,
+   "n": 60,
+   "pct": 91.7,
+   "ci95": [
+    81.9,
+    96.4
+   ]
+  },
+  "not_covered_top1": {
+   "units": 145,
+   "verdicts": {
+    "right": 131,
+    "unclear": 12,
+    "miss": 2
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 2,
+    "n": 145,
+    "pct": 1.4,
+    "ci95": [
+     0.4,
+     4.9
+    ]
+   },
+   "miss_rate_unclear_as_miss": {
+    "k": 14,
+    "n": 145,
+    "pct": 9.7,
+    "ci95": [
+     5.8,
+     15.6
+    ]
+   }
+  },
+  "by_human": {
+   "covered": {
+    "right": 22,
+    "unclear": 7,
+    "wrong": 1
+   },
+   "precision_excluding_unclear": {
+    "k": 22,
+    "n": 23,
+    "pct": 95.7,
+    "ci95": [
+     79.0,
+     99.2
+    ]
+   },
+   "not_covered": {
+    "right": 67,
+    "unclear": 5,
+    "miss": 1
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 1,
+    "n": 73,
+    "pct": 1.4,
+    "ci95": [
+     0.2,
+     7.4
+    ]
+   }
+  },
+  "by_ai": {
+   "covered": {
+    "wrong": 4,
+    "right": 22,
+    "unclear": 4
+   },
+   "precision_excluding_unclear": {
+    "k": 22,
+    "n": 26,
+    "pct": 84.6,
+    "ci95": [
+     66.5,
+     93.9
+    ]
+   },
+   "not_covered": {
+    "right": 64,
+    "unclear": 7,
+    "miss": 1
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 1,
+    "n": 72,
+    "pct": 1.4,
+    "ci95": [
+     0.2,
+     7.5
+    ]
+   }
+  },
+  "by_no_context_level": {
+   "covered": {
+    "right": 13,
+    "unclear": 2,
+    "wrong": 1
+   },
+   "precision_excluding_unclear": {
+    "k": 13,
+    "n": 14,
+    "pct": 92.9,
+    "ci95": [
+     68.5,
+     98.7
+    ]
+   },
+   "not_covered": {
+    "right": 29,
+    "miss": 2,
+    "unclear": 2
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 2,
+    "n": 33,
+    "pct": 6.1,
+    "ci95": [
+     1.7,
+     19.6
+    ]
+   }
+  },
+  "by_wider_levels": {
+   "covered": {
+    "right": 33,
+    "unclear": 9,
+    "wrong": 4
+   },
+   "precision_excluding_unclear": {
+    "k": 33,
+    "n": 37,
+    "pct": 89.2,
+    "ci95": [
+     75.3,
+     95.7
+    ]
+   },
+   "not_covered": {
+    "right": 102,
+    "unclear": 10
+   },
+   "miss_rate_unclear_as_right": {
+    "k": 0,
+    "n": 112,
+    "pct": 0.0,
+    "ci95": [
+     0.0,
+     3.3
+    ]
+   }
+  }
+ },
+ "ccrb_pilot_recall": {
+  "references": 54,
+  "judge": {
+   "H01_min": 24.1,
+   "H02_function": 25.9,
+   "H03_file": 31.5,
+   "H04_callees1": 31.5,
+   "wider_minus_none": 5.5
+  },
+  "audit_unclear_as_right": {
+   "H01_min": 24.1,
+   "H02_function": 27.8,
+   "H03_file": 25.9,
+   "H04_callees1": 33.3,
+   "wider_minus_none": 4.9
+  },
+  "audit_unclear_as_wrong": {
+   "H01_min": 22.2,
+   "H02_function": 35.2,
+   "H03_file": 27.8,
+   "H04_callees1": 35.2,
+   "wider_minus_none": 10.5
+  },
+  "audit_strict": {
+   "H01_min": 14.8,
+   "H02_function": 25.9,
+   "H03_file": 22.2,
+   "H04_callees1": 27.8,
+   "wider_minus_none": 10.5
+  }
+ },
+ "aacr_recall": {
+  "references": 1419,
+  "levels": {
+   "H01_min": {
+    "judge": 52.3,
+    "with_audit_rates": 47.6
+   },
+   "H02_function": {
+    "judge": 53.1,
+    "with_audit_rates": 48.3
+   },
+   "H03_file": {
+    "judge": 52.3,
+    "with_audit_rates": 47.6
+   },
+   "H04_callees1": {
+    "judge": 53.2,
+    "with_audit_rates": 48.4
+   }
+  },
+  "note": "rates from the sample applied to every level alike; a level-dependent error would change the gain"
+ }
+}

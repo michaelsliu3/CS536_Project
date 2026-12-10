@@ -1,0 +1,883 @@
+{
+ "records": 68938,
+ "threads": 58340,
+ "prs": 27651,
+ "repositories": 99,
+ "threads_per_pr": {
+  "mean": 2.11,
+  "median": 1,
+  "p90": 4,
+  "max": 73
+ },
+ "prs_by_min_threads": {
+  ">=1": {
+   "prs": 27651,
+   "threads": 58340,
+   "mean_threads": 2.11,
+   "repos": 99,
+   "langs": {
+    "go": 6133,
+    "python": 5248,
+    "c_sharp": 3956,
+    "c": 2498,
+    "cpp": 2420,
+    "rust": 2249,
+    "java": 2037,
+    "javascript": 1352,
+    "typescript": 1124,
+    "ruby": 634
+   }
+  },
+  ">=2": {
+   "prs": 11328,
+   "threads": 42017,
+   "mean_threads": 3.71,
+   "repos": 96,
+   "langs": {
+    "go": 2525,
+    "python": 2157,
+    "c_sharp": 1860,
+    "c": 1046,
+    "rust": 936,
+    "cpp": 925,
+    "java": 900,
+    "javascript": 422,
+    "typescript": 374,
+    "ruby": 183
+   }
+  },
+  ">=3": {
+   "prs": 5906,
+   "threads": 31173,
+   "mean_threads": 5.28,
+   "repos": 93,
+   "langs": {
+    "go": 1338,
+    "python": 1105,
+    "c_sharp": 1027,
+    "c": 554,
+    "cpp": 505,
+    "rust": 478,
+    "java": 455,
+    "javascript": 201,
+    "typescript": 175,
+    "ruby": 68
+   }
+  },
+  ">=4": {
+   "prs": 3550,
+   "threads": 24105,
+   "mean_threads": 6.79,
+   "repos": 86,
+   "langs": {
+    "go": 819,
+    "python": 656,
+    "c_sharp": 629,
+    "cpp": 340,
+    "c": 336,
+    "rust": 273,
+    "java": 267,
+    "javascript": 100,
+    "typescript": 100,
+    "ruby": 30
+   }
+  },
+  ">=5": {
+   "prs": 2326,
+   "threads": 19209,
+   "mean_threads": 8.26,
+   "repos": 79,
+   "langs": {
+    "go": 543,
+    "c_sharp": 437,
+    "python": 416,
+    "cpp": 238,
+    "c": 226,
+    "java": 170,
+    "rust": 161,
+    "javascript": 62,
+    "typescript": 54,
+    "ruby": 19
+   }
+  },
+  ">=6": {
+   "prs": 1606,
+   "threads": 15609,
+   "mean_threads": 9.72,
+   "repos": 74,
+   "langs": {
+    "go": 363,
+    "c_sharp": 316,
+    "python": 285,
+    "cpp": 188,
+    "c": 162,
+    "java": 111,
+    "rust": 106,
+    "javascript": 36,
+    "typescript": 29,
+    "ruby": 10
+   }
+  },
+  ">=8": {
+   "prs": 848,
+   "threads": 10771,
+   "mean_threads": 12.7,
+   "repos": 57,
+   "langs": {
+    "go": 172,
+    "c_sharp": 164,
+    "python": 158,
+    "cpp": 114,
+    "c": 90,
+    "java": 62,
+    "rust": 54,
+    "javascript": 16,
+    "typescript": 16,
+    "ruby": 2
+   }
+  },
+  ">=10": {
+   "prs": 508,
+   "threads": 7921,
+   "mean_threads": 15.59,
+   "repos": 52,
+   "langs": {
+    "go": 102,
+    "c_sharp": 98,
+    "python": 97,
+    "cpp": 73,
+    "c": 51,
+    "java": 38,
+    "rust": 29,
+    "javascript": 10,
+    "typescript": 9,
+    "ruby": 1
+   }
+  },
+  ">=15": {
+   "prs": 192,
+   "threads": 4284,
+   "mean_threads": 22.31,
+   "repos": 40,
+   "langs": {
+    "python": 43,
+    "c_sharp": 42,
+    "go": 30,
+    "cpp": 29,
+    "c": 18,
+    "java": 12,
+    "rust": 11,
+    "javascript": 4,
+    "typescript": 3
+   }
+  }
+ },
+ "commented_hunks_per_pr": {
+  "mean": 1.68,
+  "median": 1
+ },
+ "commented_files_per_pr": {
+  "mean": 1.49,
+  "median": 1
+ },
+ "aacr": {
+  "prs": 196,
+  "comments": 1506,
+  "comments_per_pr": {
+   "mean": 7.68,
+   "median": 6.0
+  },
+  "commented_files_per_pr": {
+   "mean": 3.35,
+   "median": 2.0
+  }
+ },
+ "kinds": {
+  "praise": {
+   "n": 705,
+   "pct": 1.2
+  },
+  "pointer": {
+   "n": 711,
+   "pct": 1.2
+  },
+  "short": {
+   "n": 2986,
+   "pct": 5.1
+  },
+  "question": {
+   "n": 24531,
+   "pct": 42.0
+  },
+  "question_start": {
+   "n": 12780,
+   "pct": 21.9
+  },
+  "nit": {
+   "n": 1583,
+   "pct": 2.7
+  },
+  "suggestion": {
+   "n": 4132,
+   "pct": 7.1
+  },
+  "acted": {
+   "n": 11491,
+   "pct": 19.7
+  },
+  "pushback": {
+   "n": 3343,
+   "pct": 5.7
+  }
+ },
+ "replies": {
+  "with_reply": 60.5
+ },
+ "first_comment_chars": {
+  "median": 106.0
+ },
+ "praise_pointer_or_short": {
+  "n": 3470,
+  "pct": 5.9
+ },
+ "named_code": {
+  "all": {
+   "no code": {
+    "n": 29481,
+    "pct": 50.5
+   },
+   "hunk": {
+    "n": 13586,
+    "pct": 23.3
+   },
+   "function": {
+    "n": 1790,
+    "pct": 3.1
+   },
+   "file": {
+    "n": 2224,
+    "pct": 3.8
+   },
+   "beyond": {
+    "n": 11259,
+    "pct": 19.3
+   }
+  },
+  "substantive": {
+   "no code": {
+    "n": 26255,
+    "pct": 47.8
+   },
+   "hunk": {
+    "n": 13455,
+    "pct": 24.5
+   },
+   "function": {
+    "n": 1779,
+    "pct": 3.2
+   },
+   "file": {
+    "n": 2208,
+    "pct": 4.0
+   },
+   "beyond": {
+    "n": 11173,
+    "pct": 20.4
+   }
+  },
+  "line_only": {
+   "n": 6064,
+   "pct": 10.4
+  },
+  "by_lang": {
+   "c": {
+    "no code": {
+     "n": 2753,
+     "pct": 51.3
+    },
+    "hunk": {
+     "n": 1229,
+     "pct": 22.9
+    },
+    "function": {
+     "n": 134,
+     "pct": 2.5
+    },
+    "file": {
+     "n": 305,
+     "pct": 5.7
+    },
+    "beyond": {
+     "n": 942,
+     "pct": 17.6
+    }
+   },
+   "c_sharp": {
+    "no code": {
+     "n": 4409,
+     "pct": 47.0
+    },
+    "hunk": {
+     "n": 2294,
+     "pct": 24.4
+    },
+    "function": {
+     "n": 358,
+     "pct": 3.8
+    },
+    "file": {
+     "n": 220,
+     "pct": 2.3
+    },
+    "beyond": {
+     "n": 2108,
+     "pct": 22.5
+    }
+   },
+   "cpp": {
+    "no code": {
+     "n": 2572,
+     "pct": 45.9
+    },
+    "hunk": {
+     "n": 1532,
+     "pct": 27.3
+    },
+    "function": {
+     "n": 123,
+     "pct": 2.2
+    },
+    "file": {
+     "n": 311,
+     "pct": 5.6
+    },
+    "beyond": {
+     "n": 1065,
+     "pct": 19.0
+    }
+   },
+   "go": {
+    "no code": {
+     "n": 6759,
+     "pct": 52.7
+    },
+    "hunk": {
+     "n": 2804,
+     "pct": 21.9
+    },
+    "function": {
+     "n": 338,
+     "pct": 2.6
+    },
+    "file": {
+     "n": 562,
+     "pct": 4.4
+    },
+    "beyond": {
+     "n": 2359,
+     "pct": 18.4
+    }
+   },
+   "java": {
+    "no code": {
+     "n": 2180,
+     "pct": 49.7
+    },
+    "hunk": {
+     "n": 981,
+     "pct": 22.4
+    },
+    "function": {
+     "n": 179,
+     "pct": 4.1
+    },
+    "file": {
+     "n": 112,
+     "pct": 2.6
+    },
+    "beyond": {
+     "n": 932,
+     "pct": 21.3
+    }
+   },
+   "javascript": {
+    "no code": {
+     "n": 1080,
+     "pct": 47.6
+    },
+    "hunk": {
+     "n": 583,
+     "pct": 25.7
+    },
+    "function": {
+     "n": 79,
+     "pct": 3.5
+    },
+    "file": {
+     "n": 104,
+     "pct": 4.6
+    },
+    "beyond": {
+     "n": 422,
+     "pct": 18.6
+    }
+   },
+   "python": {
+    "no code": {
+     "n": 6144,
+     "pct": 55.3
+    },
+    "hunk": {
+     "n": 2384,
+     "pct": 21.5
+    },
+    "function": {
+     "n": 319,
+     "pct": 2.9
+    },
+    "file": {
+     "n": 346,
+     "pct": 3.1
+    },
+    "beyond": {
+     "n": 1908,
+     "pct": 17.2
+    }
+   },
+   "ruby": {
+    "no code": {
+     "n": 409,
+     "pct": 42.8
+    },
+    "hunk": {
+     "n": 248,
+     "pct": 26.0
+    },
+    "function": {
+     "n": 35,
+     "pct": 3.7
+    },
+    "file": {
+     "n": 26,
+     "pct": 2.7
+    },
+    "beyond": {
+     "n": 237,
+     "pct": 24.8
+    }
+   },
+   "rust": {
+    "no code": {
+     "n": 2240,
+     "pct": 49.6
+    },
+    "hunk": {
+     "n": 1020,
+     "pct": 22.6
+    },
+    "function": {
+     "n": 152,
+     "pct": 3.4
+    },
+    "file": {
+     "n": 174,
+     "pct": 3.9
+    },
+    "beyond": {
+     "n": 928,
+     "pct": 20.6
+    }
+   },
+   "typescript": {
+    "no code": {
+     "n": 935,
+     "pct": 48.2
+    },
+    "hunk": {
+     "n": 511,
+     "pct": 26.3
+    },
+    "function": {
+     "n": 73,
+     "pct": 3.8
+    },
+    "file": {
+     "n": 64,
+     "pct": 3.3
+    },
+    "beyond": {
+     "n": 358,
+     "pct": 18.4
+    }
+   }
+  },
+  "by_year": {
+   "2013": {
+    "no code": {
+     "n": 2,
+     "pct": 66.7
+    },
+    "hunk": {
+     "n": 1,
+     "pct": 33.3
+    },
+    "function": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "file": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "beyond": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "2014": {
+    "no code": {
+     "n": 4,
+     "pct": 80.0
+    },
+    "hunk": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "function": {
+     "n": 1,
+     "pct": 20.0
+    },
+    "file": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "beyond": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "2015": {
+    "no code": {
+     "n": 22,
+     "pct": 52.4
+    },
+    "hunk": {
+     "n": 13,
+     "pct": 31.0
+    },
+    "function": {
+     "n": 3,
+     "pct": 7.1
+    },
+    "file": {
+     "n": 1,
+     "pct": 2.4
+    },
+    "beyond": {
+     "n": 3,
+     "pct": 7.1
+    }
+   },
+   "2016": {
+    "no code": {
+     "n": 21,
+     "pct": 53.8
+    },
+    "hunk": {
+     "n": 10,
+     "pct": 25.6
+    },
+    "function": {
+     "n": 2,
+     "pct": 5.1
+    },
+    "file": {
+     "n": 1,
+     "pct": 2.6
+    },
+    "beyond": {
+     "n": 5,
+     "pct": 12.8
+    }
+   },
+   "2017": {
+    "no code": {
+     "n": 60,
+     "pct": 57.1
+    },
+    "hunk": {
+     "n": 21,
+     "pct": 20.0
+    },
+    "function": {
+     "n": 4,
+     "pct": 3.8
+    },
+    "file": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "beyond": {
+     "n": 20,
+     "pct": 19.0
+    }
+   },
+   "2018": {
+    "no code": {
+     "n": 207,
+     "pct": 58.1
+    },
+    "hunk": {
+     "n": 71,
+     "pct": 19.9
+    },
+    "function": {
+     "n": 7,
+     "pct": 2.0
+    },
+    "file": {
+     "n": 10,
+     "pct": 2.8
+    },
+    "beyond": {
+     "n": 61,
+     "pct": 17.1
+    }
+   },
+   "2019": {
+    "no code": {
+     "n": 1569,
+     "pct": 50.9
+    },
+    "hunk": {
+     "n": 677,
+     "pct": 22.0
+    },
+    "function": {
+     "n": 74,
+     "pct": 2.4
+    },
+    "file": {
+     "n": 125,
+     "pct": 4.1
+    },
+    "beyond": {
+     "n": 639,
+     "pct": 20.7
+    }
+   },
+   "2020": {
+    "no code": {
+     "n": 4793,
+     "pct": 52.5
+    },
+    "hunk": {
+     "n": 1998,
+     "pct": 21.9
+    },
+    "function": {
+     "n": 258,
+     "pct": 2.8
+    },
+    "file": {
+     "n": 348,
+     "pct": 3.8
+    },
+    "beyond": {
+     "n": 1724,
+     "pct": 18.9
+    }
+   },
+   "2021": {
+    "no code": {
+     "n": 5262,
+     "pct": 51.1
+    },
+    "hunk": {
+     "n": 2403,
+     "pct": 23.3
+    },
+    "function": {
+     "n": 306,
+     "pct": 3.0
+    },
+    "file": {
+     "n": 381,
+     "pct": 3.7
+    },
+    "beyond": {
+     "n": 1942,
+     "pct": 18.9
+    }
+   },
+   "2022": {
+    "no code": {
+     "n": 5033,
+     "pct": 49.6
+    },
+    "hunk": {
+     "n": 2444,
+     "pct": 24.1
+    },
+    "function": {
+     "n": 328,
+     "pct": 3.2
+    },
+    "file": {
+     "n": 388,
+     "pct": 3.8
+    },
+    "beyond": {
+     "n": 1958,
+     "pct": 19.3
+    }
+   },
+   "2023": {
+    "no code": {
+     "n": 5485,
+     "pct": 49.9
+    },
+    "hunk": {
+     "n": 2581,
+     "pct": 23.5
+    },
+    "function": {
+     "n": 356,
+     "pct": 3.2
+    },
+    "file": {
+     "n": 428,
+     "pct": 3.9
+    },
+    "beyond": {
+     "n": 2147,
+     "pct": 19.5
+    }
+   },
+   "2024": {
+    "no code": {
+     "n": 5902,
+     "pct": 49.3
+    },
+    "hunk": {
+     "n": 2902,
+     "pct": 24.3
+    },
+    "function": {
+     "n": 387,
+     "pct": 3.2
+    },
+    "file": {
+     "n": 470,
+     "pct": 3.9
+    },
+    "beyond": {
+     "n": 2304,
+     "pct": 19.3
+    }
+   },
+   "2025": {
+    "no code": {
+     "n": 1121,
+     "pct": 51.5
+    },
+    "hunk": {
+     "n": 465,
+     "pct": 21.3
+    },
+    "function": {
+     "n": 64,
+     "pct": 2.9
+    },
+    "file": {
+     "n": 72,
+     "pct": 3.3
+    },
+    "beyond": {
+     "n": 456,
+     "pct": 20.9
+    }
+   }
+  },
+  "prs_with_4plus_threads": {
+   "no code": {
+    "n": 12376,
+    "pct": 51.3
+   },
+   "hunk": {
+    "n": 5758,
+    "pct": 23.9
+   },
+   "function": {
+    "n": 586,
+    "pct": 2.4
+   },
+   "file": {
+    "n": 753,
+    "pct": 3.1
+   },
+   "beyond": {
+    "n": 4632,
+    "pct": 19.2
+   }
+  },
+  "acted_on": {
+   "no code": {
+    "n": 5531,
+    "pct": 48.1
+   },
+   "hunk": {
+    "n": 2678,
+    "pct": 23.3
+   },
+   "function": {
+    "n": 393,
+    "pct": 3.4
+   },
+   "file": {
+    "n": 472,
+    "pct": 4.1
+   },
+   "beyond": {
+    "n": 2417,
+    "pct": 21.0
+   }
+  }
+ },
+ "threads_by_year": {
+  "2013": 3,
+  "2014": 5,
+  "2015": 42,
+  "2016": 39,
+  "2017": 105,
+  "2018": 356,
+  "2019": 3084,
+  "2020": 9121,
+  "2021": 10294,
+  "2022": 10151,
+  "2023": 10997,
+  "2024": 11965,
+  "2025": 2178
+ },
+ "threads_merged": {
+  "merged": 45633,
+  "not_merged": 12707
+ },
+ "languages": {
+  "go": 12822,
+  "python": 11101,
+  "c_sharp": 9389,
+  "cpp": 5603,
+  "c": 5363,
+  "rust": 4514,
+  "java": 4384,
+  "javascript": 2268,
+  "typescript": 1941,
+  "ruby": 955
+ },
+ "hunk_lines": {
+  "median": 26.0
+ },
+ "side_left_pct": 7.0,
+ "file_level_comments": 0
+}

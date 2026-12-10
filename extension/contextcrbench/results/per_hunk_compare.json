@@ -1,0 +1,296 @@
+{
+ "aacr": {
+  "prs": 185,
+  "hunks": 1811,
+  "references": 1419,
+  "recall": {
+   "H01_min": 52.3,
+   "H02_function": 53.1,
+   "H03_file": 52.3,
+   "H04_callees1": 53.2
+  },
+  "findings_per_hunk": {
+   "H01_min": 1.53,
+   "H02_function": 1.5,
+   "H03_file": 1.5,
+   "H04_callees1": 1.51
+  },
+  "tokens_per_hunk": {
+   "H01_min": 563,
+   "H02_function": 1173,
+   "H03_file": 2039,
+   "H04_callees1": 3248
+  },
+  "covered_at": {
+   "all_four": 505,
+   "none": 424,
+   "some_not_all": 490
+  },
+  "gains_losses_vs_none": {
+   "H02_function": {
+    "gains": 179,
+    "losses": 181
+   },
+   "H03_file": {
+    "gains": 205,
+    "losses": 194
+   },
+   "H04_callees1": {
+    "gains": 212,
+    "losses": 206
+   }
+  },
+  "positive_hunks": {
+   "n": 337,
+   "per_pr": 1.82,
+   "per_hunk_pct": 18.6
+  },
+  "recall_by_group": {
+   "context=Diff Level": {
+    "n": 717,
+    "H01_min": 55.6,
+    "H02_function": 56.9,
+    "H03_file": 52.3,
+    "H04_callees1": 53.7
+   },
+   "context=File Level": {
+    "n": 481,
+    "H01_min": 47.8,
+    "H02_function": 48.6,
+    "H03_file": 50.5,
+    "H04_callees1": 50.7
+   },
+   "context=Repo Level": {
+    "n": 221,
+    "H01_min": 51.1,
+    "H02_function": 50.2,
+    "H03_file": 56.1,
+    "H04_callees1": 57.0
+   },
+   "human=False": {
+    "n": 1057,
+    "H01_min": 55.5,
+    "H02_function": 55.8,
+    "H03_file": 55.3,
+    "H04_callees1": 56.0
+   },
+   "human=True": {
+    "n": 362,
+    "H01_min": 42.8,
+    "H02_function": 45.0,
+    "H03_file": 43.4,
+    "H04_callees1": 45.0
+   },
+   "valid=n/a": {
+    "n": 1419,
+    "H01_min": 52.3,
+    "H02_function": 53.1,
+    "H03_file": 52.3,
+    "H04_callees1": 53.2
+   }
+  },
+  "wider_minus_none": {
+   "gain_points": 0.6,
+   "ci95": [
+    -1.5,
+    2.6
+   ]
+  }
+ },
+ "ccrb_pilot": {
+  "prs": 30,
+  "hunks": 108,
+  "references": 54,
+  "recall": {
+   "H01_min": 24.1,
+   "H02_function": 25.9,
+   "H03_file": 31.5,
+   "H04_callees1": 31.5
+  },
+  "findings_per_hunk": {
+   "H01_min": 1.58,
+   "H02_function": 1.57,
+   "H03_file": 1.52,
+   "H04_callees1": 1.43
+  },
+  "tokens_per_hunk": {
+   "H01_min": 708,
+   "H02_function": 1368,
+   "H03_file": 2198,
+   "H04_callees1": 3066
+  },
+  "covered_at": {
+   "all_four": 6,
+   "none": 31,
+   "some_not_all": 17
+  },
+  "gains_losses_vs_none": {
+   "H02_function": {
+    "gains": 8,
+    "losses": 6
+   },
+   "H03_file": {
+    "gains": 10,
+    "losses": 5
+   },
+   "H04_callees1": {
+    "gains": 9,
+    "losses": 5
+   }
+  },
+  "positive_hunks": {
+   "n": 16,
+   "per_pr": 0.53,
+   "per_hunk_pct": 14.8
+  },
+  "recall_by_group": {
+   "context=?": {
+    "n": 15,
+    "H01_min": 13.3,
+    "H02_function": 6.7,
+    "H03_file": 13.3,
+    "H04_callees1": 26.7
+   },
+   "context=Diff Level": {
+    "n": 15,
+    "H01_min": 33.3,
+    "H02_function": 26.7,
+    "H03_file": 33.3,
+    "H04_callees1": 40.0
+   },
+   "context=File Level": {
+    "n": 13,
+    "H01_min": 30.8,
+    "H02_function": 53.8,
+    "H03_file": 53.8,
+    "H04_callees1": 38.5
+   },
+   "context=Repo Level": {
+    "n": 11,
+    "H01_min": 18.2,
+    "H02_function": 18.2,
+    "H03_file": 27.3,
+    "H04_callees1": 18.2
+   },
+   "human=True": {
+    "n": 54,
+    "H01_min": 24.1,
+    "H02_function": 25.9,
+    "H03_file": 31.5,
+    "H04_callees1": 31.5
+   },
+   "valid=False": {
+    "n": 15,
+    "H01_min": 13.3,
+    "H02_function": 6.7,
+    "H03_file": 13.3,
+    "H04_callees1": 26.7
+   },
+   "valid=True": {
+    "n": 39,
+    "H01_min": 28.2,
+    "H02_function": 33.3,
+    "H03_file": 38.5,
+    "H04_callees1": 33.3
+   }
+  },
+  "wider_minus_none": {
+   "gain_points": 5.6,
+   "ci95": [
+    -3.3,
+    14.7
+   ]
+  }
+ },
+ "ccrb_pilot_findings_only": {
+  "prs": 30,
+  "hunks": 108,
+  "references": 39,
+  "recall": {
+   "H01_min": 28.2,
+   "H02_function": 33.3,
+   "H03_file": 38.5,
+   "H04_callees1": 33.3
+  },
+  "findings_per_hunk": {
+   "H01_min": 1.58,
+   "H02_function": 1.57,
+   "H03_file": 1.52,
+   "H04_callees1": 1.43
+  },
+  "tokens_per_hunk": {
+   "H01_min": 708,
+   "H02_function": 1368,
+   "H03_file": 2198,
+   "H04_callees1": 3066
+  },
+  "covered_at": {
+   "all_four": 5,
+   "none": 20,
+   "some_not_all": 14
+  },
+  "gains_losses_vs_none": {
+   "H02_function": {
+    "gains": 7,
+    "losses": 5
+   },
+   "H03_file": {
+    "gains": 10,
+    "losses": 5
+   },
+   "H04_callees1": {
+    "gains": 7,
+    "losses": 5
+   }
+  },
+  "positive_hunks": {
+   "n": 13,
+   "per_pr": 0.43,
+   "per_hunk_pct": 12.0
+  },
+  "recall_by_group": {
+   "context=Diff Level": {
+    "n": 15,
+    "H01_min": 33.3,
+    "H02_function": 26.7,
+    "H03_file": 33.3,
+    "H04_callees1": 40.0
+   },
+   "context=File Level": {
+    "n": 13,
+    "H01_min": 30.8,
+    "H02_function": 53.8,
+    "H03_file": 53.8,
+    "H04_callees1": 38.5
+   },
+   "context=Repo Level": {
+    "n": 11,
+    "H01_min": 18.2,
+    "H02_function": 18.2,
+    "H03_file": 27.3,
+    "H04_callees1": 18.2
+   },
+   "human=True": {
+    "n": 39,
+    "H01_min": 28.2,
+    "H02_function": 33.3,
+    "H03_file": 38.5,
+    "H04_callees1": 33.3
+   },
+   "valid=True": {
+    "n": 39,
+    "H01_min": 28.2,
+    "H02_function": 33.3,
+    "H03_file": 38.5,
+    "H04_callees1": 33.3
+   }
+  },
+  "wider_minus_none": {
+   "gain_points": 6.8,
+   "ci95": [
+    -5.1,
+    19.7
+   ]
+  }
+ }
+}

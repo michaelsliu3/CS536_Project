@@ -1,0 +1,183 @@
+{
+ "population": {
+  "top10k_threshold_stars": 6380,
+  "top10k": 9990,
+  "not_archived": 9366,
+  "in_11_languages": 7436,
+  "per_language": {
+   "Go": 756,
+   "Python": 1833,
+   "C#": 216,
+   "C++": 491,
+   "C": 316,
+   "Rust": 463,
+   "Java": 462,
+   "JavaScript": 1206,
+   "TypeScript": 1402,
+   "Ruby": 95,
+   "PHP": 196
+  }
+ },
+ "classification_sample": {
+  "repos": 1807,
+  "not_software_words_pct": 10.3,
+  "archived_pct": 5.6,
+  "fork_pct": 0.0,
+  "licenses_top": {
+   "MIT": 636,
+   "Apache-2.0": 396,
+   "NOASSERTION": 256,
+   "GPL-3.0": 144,
+   "none": 113,
+   "AGPL-3.0": 66,
+   "BSD-3-Clause": 65,
+   "GPL-2.0": 40,
+   "BSD-2-Clause": 18,
+   "MPL-2.0": 13
+  },
+  "no_or_other_licence_pct": 20.4
+ },
+ "activity": {
+  "repos": 60,
+  "repos_with_merged_prs_12m": 49,
+  "repos_with_any_human_thread_in_sample": 10,
+  "merged_prs_12m_median": 22.0,
+  "merged_prs_12m_mean": 330.6,
+  "sampled_prs": 325,
+  "top_level_threads": {
+   "human": 111,
+   "author": 3,
+   "ai_tool": 69,
+   "bot": 1
+  },
+  "threads_total": 184,
+  "share_threads_pct": {
+   "human": 60.3,
+   "author": 1.6,
+   "ai_tool": 37.5,
+   "bot": 0.5
+  },
+  "prs_with_any_human_thread_pct": 4.9,
+  "ci": [
+   3.1,
+   7.8
+  ],
+  "human_threads_per_pr_mean": 0.34,
+  "human_threads_per_pr_among_reviewed": 6.94,
+  "prs_4plus_one_commit_pct": 0.9,
+  "ci_4plus": [
+   0.3,
+   2.7
+  ],
+  "best_commit_exists_pct": 100.0,
+  "ci_exists": [
+   80.6,
+   100.0
+  ],
+  "threads_on_best_commit_among_4plus_mean": 18,
+  "human_commits_per_reviewed_pr_mean": 1.75,
+  "prs_with_ai_tool_threads_pct": 7.7,
+  "ci_ai_prs": [
+   5.3,
+   11.1
+  ],
+  "repos_with_ai_tool_threads": 11,
+  "ai_tool_logins": {
+   "Copilot": 17,
+   "gemini-code-assist[bot]": 7,
+   "chatgpt-codex-connector[bot]": 1,
+   "coderabbitai[bot]": 1,
+   "greptile-apps[bot]": 1
+  }
+ },
+ "extrapolation_11_languages": {
+  "repos": 7436,
+  "merged_prs_per_year": 2021969,
+  "ci_merged": [
+   1245741,
+   2897591
+  ],
+  "prs_4plus_human_threads_one_existing_commit_per_year": 22408,
+  "ci_prs": [
+   0,
+   33756
+  ],
+  "threads_on_that_commit_per_year": 323914,
+  "ci_threads": [
+   0,
+   836719
+  ],
+  "per_1000_repos": {
+   "merged_prs": 271916,
+   "prs_4plus": 3013,
+   "threads": 43560
+  },
+  "findings_per_year_if_63pct": 204066
+ },
+ "heavy_prs": {
+  "prs_read": 13047,
+  "prs_with_4plus_review_threads": 875,
+  "pct_4plus": 6.71,
+  "ci_4plus": [
+   6.3,
+   7.1
+  ],
+  "repos_with_any_4plus": 24,
+  "detailed": 116,
+  "with_4plus_human_one_commit": 37,
+  "and_commit_exists": 37,
+  "q_pct": 31.9,
+  "ci_q": [
+   24.1,
+   40.8
+  ],
+  "commit_exists_pct_among_4plus_human": 100.0,
+  "threads_on_best_commit_mean_among_ok": 7.54,
+  "thread_writers_in_detailed_pct": {
+   "human": 42.4,
+   "author": 7.2,
+   "ai_tool": 42.7,
+   "bot": 7.7
+  },
+  "detailed_prs_with_ai_tool_pct": 56.9,
+  "ai_tool_logins": {
+   "Copilot": 49,
+   "coderabbitai[bot]": 10,
+   "gemini-code-assist[bot]": 8,
+   "greptile-apps[bot]": 5,
+   "chatgpt-codex-connector[bot]": 4,
+   "cursor[bot]": 2,
+   "devin-ai-integration[bot]": 1
+  }
+ },
+ "extrapolation_from_thread_counts": {
+  "repos": 7436,
+  "merged_prs_per_year": 2021969,
+  "ci_merged": [
+   1199604,
+   2854131
+  ],
+  "prs_4plus_review_threads_per_year": 140893,
+  "ci_heavy": [
+   52432,
+   242907
+  ],
+  "prs_4plus_human_threads_one_existing_commit_per_year": 44940,
+  "ci_prs": [
+   15766,
+   81868
+  ],
+  "threads_on_that_commit_per_year": 338872,
+  "ci_threads": [
+   113840,
+   664471
+  ],
+  "findings_per_year_if_63pct": 213489,
+  "per_1000_repos": {
+   "merged": 271916,
+   "heavy": 18947,
+   "prs": 6044,
+   "threads": 45572
+  }
+ }
+}

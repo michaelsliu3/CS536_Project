@@ -1,0 +1,39 @@
+{
+ "listed": {
+  "n": 410,
+  "median_chars": 96.5,
+  "praise": 1.2,
+  "pointer": 2.9,
+  "short": 12.7,
+  "question": 31.5,
+  "nit": 2.0,
+  "suggestion": 9.0
+ },
+ "unlisted": {
+  "n": 284,
+  "median_chars": 94.0,
+  "praise": 0.4,
+  "pointer": 0.4,
+  "short": 11.3,
+  "question": 25.4,
+  "nit": 6.0,
+  "suggestion": 25.4
+ },
+ "unlisted_examples": [
+  "Are we trying to maintain the same behavior with this PR? If not, I would love to have the `meta` parse this directly as an `ExprPath` rather than having to parse a string literal and then parse that ",
+  "Should also test `ShareWorker` here",
+  "For things on a single line, our style says to leave off the braces.",
+  "IMO, the `workerImportMetaUrl` function extracted separately will generate additional loops. Can it be combined with the following logic?",
+  "You probably want to import from `lib`, not `src`, otherwise path mapping goes crazy.",
+  "add javadocs ",
+  "javadoc ",
+  "Should this be `None` as in `fs.rs`?",
+  "```suggestion\r\n        // Parse `#[visibility(vertex, ...)]`.\r\n        Path(path) if path == VISIBILITY_VERTEX => {\r\n            visibility.vertex = true;\r\n        }\r\n        // Parse `#[visibility(fr",
+  "missing EOL",
+  "```go\r\nvar cond builder.Cond = builder.Eq{\r\n    \"repo_id\": repositoryID,\r\n    \"type\": packageType,\r\n}\r\n```",
+  "Why do we need this? If it's not used anywhere now, we should remove it to keep the patch simple.",
+  "```suggestion\r\n    required_one_of = @(,@(\"filter\",\"identity\",\"ldap_filter\"))\r\n```",
+  "warning: variable 'initialMask0' of type 'Mask' can be declared 'const' [misc-const-correctness]\n\n```suggestion\n  Mask const initialMask0(*m_initialMask0);\n```\n",
+  "```suggestion\r\n        private static readonly object[] s_boxedStatusCodes = new object[512];\r\n\r\n        private static object GetBoxedStatusCode(int statusCode)\r\n        {\r\n            object[] boxes"
+ ]
+}

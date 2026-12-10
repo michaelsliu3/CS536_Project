@@ -1,0 +1,126 @@
+{
+ "repositories_done": 469,
+ "normal": 469,
+ "giant": [],
+ "missing": 0,
+ "scale_to_all": 14.92,
+ "merged_prs": {
+  "n": 148756,
+  "per_year_all_repos": 2218970,
+  "by_bots_pct": 17.8,
+  "with_1plus_threads_pct": 30.9,
+  "with_4plus_threads_pct": 10.5
+ },
+ "heavy_prs": {
+  "n": 15566,
+  "per_year_all_repos": 232196,
+  "repos_with_any": 203,
+  "share_top10_repos_pct": 49.8,
+  "share_top1pct_repos_pct": 32.4,
+  "per_year_ci95": [
+   150824,
+   348875
+  ]
+ },
+ "heavy_pr_size": {
+  "files_median": 11.0,
+  "lines_median": 617.5,
+  "within_limit_pct": 74.1,
+  "lines_p90": 3607
+ },
+ "by_language": {
+  "TypeScript": {
+   "repos": 81,
+   "merged": 46386,
+   "heavy": 6122,
+   "repos_with_heavy": 46,
+   "heavy_pct_of_all_heavy": 39.3
+  },
+  "Python": {
+   "repos": 106,
+   "merged": 28151,
+   "heavy": 2515,
+   "repos_with_heavy": 42,
+   "heavy_pct_of_all_heavy": 16.2
+  },
+  "Java": {
+   "repos": 25,
+   "merged": 13857,
+   "heavy": 1992,
+   "repos_with_heavy": 12,
+   "heavy_pct_of_all_heavy": 12.8
+  },
+  "Rust": {
+   "repos": 31,
+   "merged": 12776,
+   "heavy": 1270,
+   "repos_with_heavy": 17,
+   "heavy_pct_of_all_heavy": 8.2
+  },
+  "C++": {
+   "repos": 24,
+   "merged": 9854,
+   "heavy": 1186,
+   "repos_with_heavy": 13,
+   "heavy_pct_of_all_heavy": 7.6
+  },
+  "Go": {
+   "repos": 47,
+   "merged": 16637,
+   "heavy": 1135,
+   "repos_with_heavy": 30,
+   "heavy_pct_of_all_heavy": 7.3
+  },
+  "Ruby": {
+   "repos": 9,
+   "merged": 6966,
+   "heavy": 725,
+   "repos_with_heavy": 7,
+   "heavy_pct_of_all_heavy": 4.7
+  },
+  "JavaScript": {
+   "repos": 88,
+   "merged": 8800,
+   "heavy": 275,
+   "repos_with_heavy": 16,
+   "heavy_pct_of_all_heavy": 1.8
+  },
+  "C#": {
+   "repos": 14,
+   "merged": 1581,
+   "heavy": 173,
+   "repos_with_heavy": 6,
+   "heavy_pct_of_all_heavy": 1.1
+  },
+  "PHP": {
+   "repos": 22,
+   "merged": 2908,
+   "heavy": 155,
+   "repos_with_heavy": 9,
+   "heavy_pct_of_all_heavy": 1.0
+  },
+  "C": {
+   "repos": 22,
+   "merged": 840,
+   "heavy": 18,
+   "repos_with_heavy": 5,
+   "heavy_pct_of_all_heavy": 0.1
+  }
+ },
+ "disk_mb_of_heavy_prs_repos": {
+  "median": 253,
+  "p90": 2149,
+  "over_2gb_pct": 18.9
+ },
+ "licence_of_heavy_prs": {
+  "NOASSERTION": 29.7,
+  "Apache-2.0": 29.2,
+  "MIT": 23.7,
+  "AGPL-3.0": 6.0,
+  "GPL-3.0": 5.0,
+  "BSD-2-Clause": 3.2,
+  "GPL-2.0": 1.8,
+  "BSD-3-Clause": 0.5
+ },
+ "giant_repositories": []
+}
